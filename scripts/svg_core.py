@@ -162,13 +162,16 @@ def build_snake_route(
     half = cell_size / 2.0
     coords = [(origin_x + c * pitch + half, origin_y + r * pitch + half) for c, r in steps]
 
-    # Build clean polyline path (collapse collinear segments for tiny SVG size)
+    # Build clean polyline path (collapse ONLY same-direction collinear segments;
+    # never drop turnaround vertices where the snake reverses along a column!)
     compact: list[tuple[float, float]] = [coords[0]]
     for i in range(1, len(coords) - 1):
         x0, y0 = compact[-1]
         x1, y1 = coords[i]
         x2, y2 = coords[i + 1]
-        if (x0 == x1 == x2) or (y0 == y1 == y2):
+        dx1, dy1 = x1 - x0, y1 - y0
+        dx2, dy2 = x2 - x1, y2 - y1
+        if (dx1 == 0 and dx2 == 0 and dy1 * dy2 > 0) or (dy1 == 0 and dy2 == 0 and dx1 * dx2 > 0):
             continue
         compact.append((x1, y1))
     compact.append(coords[-1])

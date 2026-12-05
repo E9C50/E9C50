@@ -44,14 +44,20 @@ def render_snake(theme_id: str, mode: str, ctx: dict[str, Any]) -> str:
 
     path_d, total_len, hit_frac = build_snake_route(levels, ox, oy, pitch, cell)
     dur = 15.0
-    snake_len = 86.0
-    head_len = 13.0
-    gap = total_len + 200.0
+    t_end_pct = 94.0
+    snake_len = 84.0
+    head_len = 12.0
+    travel = total_len + snake_len
+    gap = travel + 300.0
 
-    # Render 53x7 cells; active cells get synchronized eating SMIL animation!
+    # Render 53x7 cells; active cells use PURE CSS @keyframes on the exact same
+    # CSS animation timeline as the snake (eliminates SMIL vs CSS clock desync
+    # when browser tabs are backgrounded or suspended!).
     cell_rx = 2.6 if theme_id != "retro-arcade" else 1.0
     cells_svg = []
+    cell_keyframes = []
     empty_col = p["heat"][0]
+    anim_idx = 0
     for c in range(cols):
         for r in range(7):
             lvl = levels[c][r]
@@ -59,15 +65,18 @@ def render_snake(theme_id: str, mode: str, ctx: dict[str, Any]) -> str:
             cy = oy + r * pitch
             fill = p["heat"][min(4, lvl)]
             if lvl > 0 and (c, r) in hit_frac:
-                frac = hit_frac[(c, r)]
-                # Slight lead so cell vanishes right under snake head
-                t1 = max(0.005, min(0.92, frac))
-                t2 = min(0.95, t1 + 0.014)
+                d_cell = hit_frac[(c, r)] * total_len
+                p_hit = t_end_pct * (d_cell / max(1.0, travel))
+                p_start = max(0.05, min(93.6, p_hit))
+                p_eaten = min(94.4, p_start + 0.45)
+                cname = f"c{anim_idx}"
+                anim_idx += 1
+                cell_keyframes.append(
+                    f"@keyframes {cname}{{0%,{p_start:.2f}%{{fill:{fill}}}{p_eaten:.2f}%,95.5%{{fill:{empty_col}}}98.8%,100%{{fill:{fill}}}}}"
+                    f".{cname}{{animation:{cname} {dur}s linear infinite}}"
+                )
                 cells_svg.append(
-                    f'<rect x="{cx:.1f}" y="{cy:.1f}" width="{cell}" height="{cell}" rx="{cell_rx}" fill="{fill}">'
-                    f'<animate attributeName="fill" values="{fill};{fill};{empty_col};{empty_col};{fill}" '
-                    f'keyTimes="0;{t1:.4f};{t2:.4f};0.97;1" dur="{dur}s" repeatCount="indefinite"/>'
-                    f"</rect>"
+                    f'<rect class="{cname}" x="{cx:.1f}" y="{cy:.1f}" width="{cell}" height="{cell}" rx="{cell_rx}" fill="{fill}"/>'
                 )
             else:
                 cells_svg.append(
@@ -108,20 +117,24 @@ def render_snake(theme_id: str, mode: str, ctx: dict[str, Any]) -> str:
     crt_def = crt_scanline_defs("ra-snk-crt", 0.08 if is_dark else 0.03) if theme_id == "retro-arcade" else ""
     crt_ov = f'<rect x="1" y="1" width="{w-2}" height="{h-2}" rx="{r_outer}" fill="url(#ra-snk-crt)"/>' if theme_id == "retro-arcade" else ""
 
+    body_end = snake_len - travel
+    head_end = head_len - travel
+    cell_css = "\n      ".join(cell_keyframes)
+
     return f'''<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="100%" role="img" aria-label="E9C50 Contribution Snake">
   <defs>
     <style>
       .mono {{ font-family: {mono}; }}
       .sans {{ font-family: {sans}; }}
       @keyframes snakeRun {{
-        0% {{ stroke-dashoffset: {snake_len:.1f}; }}
-        96% {{ stroke-dashoffset: -{total_len:.1f}; }}
-        100% {{ stroke-dashoffset: -{total_len:.1f}; }}
+        0% {{ stroke-dashoffset: {snake_len:.1f}; opacity: 1; }}
+        {t_end_pct:.0f}% {{ stroke-dashoffset: {body_end:.1f}; opacity: 1; }}
+        95%, 100% {{ stroke-dashoffset: {body_end:.1f}; opacity: 0; }}
       }}
       @keyframes headRun {{
-        0% {{ stroke-dashoffset: {head_len:.1f}; }}
-        96% {{ stroke-dashoffset: -{total_len:.1f}; }}
-        100% {{ stroke-dashoffset: -{total_len:.1f}; }}
+        0% {{ stroke-dashoffset: {head_len:.1f}; opacity: 1; }}
+        {t_end_pct:.0f}% {{ stroke-dashoffset: {head_end:.1f}; opacity: 1; }}
+        95%, 100% {{ stroke-dashoffset: {head_end:.1f}; opacity: 0; }}
       }}
       .snk-glow {{
         stroke-dasharray: {snake_len:.1f} {gap:.1f};
@@ -135,6 +148,7 @@ def render_snake(theme_id: str, mode: str, ctx: dict[str, Any]) -> str:
         stroke-dasharray: {head_len:.1f} {gap:.1f};
         animation: headRun {dur}s linear infinite;
       }}
+      {cell_css}
     </style>
     <filter id="snk-blur" x="-10%" y="-10%" width="120%" height="120%">
       <feGaussianBlur stdDeviation="3.2"/>
