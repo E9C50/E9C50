@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 164" width="100%" role="img" aria-label="Project DouZero">
+  <defs>
+    <style>
+      .sans { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="pc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#1A7F37"/>
+      <stop offset="100%" stop-color="#0969DA"/>
+    </linearGradient>
+    <clipPath id="pc-clip"><rect x="1" y="1" width="438" height="162" rx="8"/></clipPath>
+    
+  </defs>
+
+  <g clip-path="url(#pc-clip)">
+    <rect x="0" y="0" width="440" height="164" fill="#F6F8FA"/>
+    <rect x="1" y="1" width="438" height="28" rx="8" fill="#EAEEF2"/><rect x="1" y="16" width="438" height="13" fill="#EAEEF2"/><line x1="1" y1="29" x2="439" y2="29" stroke="#D0D7DE" stroke-width="1"/><text x="16" y="19" class="mono" font-size="11" fill="#1A7F37">$ gh repo view E9C50/DouZero</text>
+    
+    <text x="422" y="19" text-anchor="end" class="mono" font-size="10" fill="#6E7781">RL GAME AI</text>
+
+    <!-- Repo Name -->
+    <text x="20" y="58" class="sans" font-size="20" font-weight="800" fill="#1F2328">DouZero</text>
+
+    <!-- Bilingual Descriptions -->
+    <text x="20" y="84" class="sans" font-size="12.2" font-weight="500" fill="#57606A">基于强化学习适配腾讯欢乐斗地主的实战游戏 AI 引擎</text>
+    <text x="20" y="107" class="mono" font-size="10.5" fill="#6E7781">Deep RL DouDizhu AI adapted for live card-game play</text>
+
+    <!-- Bottom Metadata Bar -->
+    <line x1="20" y1="126" x2="420" y2="126" stroke="#D0D7DE" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="26" cy="144" r="4.5" fill="#3572A5"/>
+    <text x="38" y="148" class="mono" font-size="11.5" font-weight="600" fill="#1F2328">Python</text>
+
+    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9A6700">★ 2</text>
+    <text x="342" y="148" text-anchor="end" class="mono" font-size="12" fill="#57606A">⑂ 0</text>
+    <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#1A7F37">OPEN ↗</text>
+    
+  </g>
+  <rect x="1" y="1" width="438" height="162" rx="8" fill="none" stroke="#D0D7DE" stroke-width="1.3"/>
+</svg>

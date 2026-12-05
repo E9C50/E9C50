@@ -1,0 +1,12 @@
+{
+  "coins": 1,
+  "checkins": 1,
+  "entries": [
+    {
+      "user": "E9C50",
+      "action": "checkin",
+      "message": "Welcome to my GitHub space! Drop a coin or sign the guestbook below.",
+      "date": "2026-12-04"
+    }
+  ]
+}

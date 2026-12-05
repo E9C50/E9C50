@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 296" width="100%" role="img" aria-label="E9C50 Cosmic Pilot Dossier">
+  <defs>
+    <style>
+      .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      
+      @keyframes phrase1 { 0%, 28% { opacity: 1; transform: translateY(0); } 33%, 96% { opacity: 0; transform: translateY(-6px); } 100% { opacity: 1; transform: translateY(0); } }
+      @keyframes phrase2 { 0%, 30% { opacity: 0; transform: translateY(6px); } 34%, 62% { opacity: 1; transform: translateY(0); } 67%, 100% { opacity: 0; transform: translateY(-6px); } }
+      @keyframes phrase3 { 0%, 64% { opacity: 0; transform: translateY(6px); } 68%, 95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-6px); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes driftA { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(22px, -12px); } }
+      @keyframes driftB { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-20px, 14px); } }
+      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes revSpin { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes scanMove { 0% { transform: translateY(-10px); opacity: 0; } 15% { opacity: 0.6; } 85% { opacity: 0.6; } 100% { transform: translateY(230px); opacity: 0; } }
+      .p1 { animation: phrase1 11s ease-in-out infinite; }
+      .p2 { animation: phrase2 11s ease-in-out infinite; }
+      .p3 { animation: phrase3 11s ease-in-out infinite; }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      .blink { animation: blink 1s step-end infinite; }
+      .drift-a { animation: driftA 9s ease-in-out infinite; }
+      .drift-b { animation: driftB 11s ease-in-out infinite; }
+      .float-y { animation: floatY 3.4s ease-in-out infinite; }
+    
+    </style>
+    <linearGradient id="ch-radar-wedge" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0284C7" stop-opacity="0.45"/>
+      <stop offset="100%" stop-color="#0284C7" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="898" height="294" rx="14" fill="#FFFFFF" stroke="#C7D2FE" stroke-width="1.2"/>
+  <path d="M 10 24 L 10 10 L 24 10 M 876 10 L 890 10 L 890 24 M 890 272 L 890 286 L 876 286 M 24 286 L 10 286 L 10 272" fill="none" stroke="#0284C7" stroke-width="1.5" stroke-linecap="square"/>
+
+  <!-- Left Radar Scope -->
+  <rect x="24" y="24" width="296" height="248" rx="10" fill="#F4F7FF" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="38" y="44" class="mono" font-size="10.5" font-weight="700" fill="#0284C7">SKILL RADAR // 6-AXIS</text>
+  <g transform="translate(172, 156)">
+    <circle cx="0" cy="0" r="58" fill="none" stroke="#C7D2FE" stroke-width="1" stroke-dasharray="3 4"/>
+    <circle cx="0" cy="0" r="38" fill="none" stroke="#C7D2FE" stroke-width="1"/>
+    <circle cx="0" cy="0" r="19" fill="none" stroke="#C7D2FE" stroke-width="1"/>
+    <line x1="-60" y1="0" x2="60" y2="0" stroke="#C7D2FE" stroke-width="0.8"/>
+    <line x1="0" y1="-60" x2="0" y2="60" stroke="#C7D2FE" stroke-width="0.8"/>
+    <!-- Rotating sweep -->
+    <g style="animation: slowSpin 7s linear infinite;">
+      <path d="M 0 0 L 0 -58 A 58 58 0 0 1 41 -41 Z" fill="url(#ch-radar-wedge)"/>
+      <line x1="0" y1="0" x2="0" y2="-58" stroke="#0284C7" stroke-width="1.6"/>
+    </g>
+    <polygon points="0.0,-50.0 46.0,-24.0 42.0,30.0 0.0,52.0 -44.0,28.0 -46.0,-24.0" fill="#0284C7" fill-opacity="0.18" stroke="#0284C7" stroke-width="1.5"/>
+    <circle cx="0.0" cy="-50.0" r="3.8" fill="#0284C7"/><text x="0" y="-68" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#475569">BACKEND</text><circle cx="46.0" cy="-24.0" r="3.8" fill="#DB2777"/><text x="66" y="-24" text-anchor="start" class="mono" font-size="9.5" font-weight="700" fill="#475569">AI AGENT</text><circle cx="42.0" cy="30.0" r="3.8" fill="#D97706"/><text x="64" y="34" text-anchor="start" class="mono" font-size="9.5" font-weight="700" fill="#475569">GAME DEV</text><circle cx="0.0" cy="52.0" r="3.8" fill="#0284C7"/><text x="0" y="76" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#475569">FULL-STACK</text><circle cx="-44.0" cy="28.0" r="3.8" fill="#4F46E5"/><text x="-64" y="34" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#475569">SYSTEMS</text><circle cx="-46.0" cy="-24.0" r="3.8" fill="#DB2777"/><text x="-66" y="-24" text-anchor="end" class="mono" font-size="9.5" font-weight="700" fill="#475569">DEVTOOLS</text>
+  </g>
+
+  <!-- Right Dossier -->
+  <text x="348" y="44" class="mono" font-size="12" font-weight="700" letter-spacing="1.6" fill="#0284C7">PILOT DOSSIER // CALLSIGN E9C50</text>
+  <text x="862" y="44" text-anchor="end" class="mono" font-size="11" fill="#D97706">SIGNAL 99.8%</text>
+  <line x1="348" y1="54" x2="862" y2="54" stroke="#C7D2FE" stroke-width="1"/>
+  <text x="348" y="76" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">IDENTITY</text><text x="458" y="76" class="sans" font-size="13" fill="#0F172A">E9C50 · Shanghai, China (UTC+8)</text><line x1="348" y1="85" x2="862" y2="85" stroke="#C7D2FE" stroke-opacity="0.6" stroke-width="1"/><text x="348" y="105" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">ROLE</text><text x="458" y="105" class="sans" font-size="13" fill="#0F172A">Full-Stack / Backend Engineer · 全栈与后端开发者</text><line x1="348" y1="114" x2="862" y2="114" stroke="#C7D2FE" stroke-opacity="0.6" stroke-width="1"/><text x="348" y="134" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">CORE STACK</text><text x="458" y="134" class="sans" font-size="13" fill="#0F172A">Java · Go · Rust · Python · Vue 3 · TypeScript</text><line x1="348" y1="143" x2="862" y2="143" stroke="#C7D2FE" stroke-opacity="0.6" stroke-width="1"/><text x="348" y="163" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">EXPLORING</text><text x="458" y="163" class="sans" font-size="13" fill="#0F172A">AI Agents · MMO / Indie Games · DevTools · CV</text><line x1="348" y1="172" x2="862" y2="172" stroke="#C7D2FE" stroke-opacity="0.6" stroke-width="1"/><text x="348" y="192" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">UPTIME</text><text x="458" y="192" class="sans" font-size="13" fill="#0F172A">9 Years, 10 Months on GitHub (Since 2017)</text><line x1="348" y1="201" x2="862" y2="201" stroke="#C7D2FE" stroke-opacity="0.6" stroke-width="1"/><text x="348" y="221" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">HIGHLIGHTS</text><text x="458" y="221" class="sans" font-size="13" fill="#0F172A">★ 176 Stars · ⑂ 61 Forks · 28 Public Repos</text><line x1="348" y1="230" x2="862" y2="230" stroke="#C7D2FE" stroke-opacity="0.6" stroke-width="1"/><text x="348" y="250" class="mono" font-size="11" font-weight="700" letter-spacing="1" fill="#DB2777">CONTACT</text><text x="458" y="250" class="sans" font-size="13" fill="#0F172A">jasonfu516@outlook.com  |  github.com/E9C50</text>
+</svg>

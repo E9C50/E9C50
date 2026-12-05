@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 248" width="100%" role="img" aria-label="E9C50 Retro Arcade Hero">
+  <defs>
+    <style>
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      .sans { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace; }
+      
+      @keyframes phrase1 { 0%, 28% { opacity: 1; transform: translateY(0); } 33%, 96% { opacity: 0; transform: translateY(-6px); } 100% { opacity: 1; transform: translateY(0); } }
+      @keyframes phrase2 { 0%, 30% { opacity: 0; transform: translateY(6px); } 34%, 62% { opacity: 1; transform: translateY(0); } 67%, 100% { opacity: 0; transform: translateY(-6px); } }
+      @keyframes phrase3 { 0%, 64% { opacity: 0; transform: translateY(6px); } 68%, 95% { opacity: 1; transform: translateY(0); } 100% { opacity: 0; transform: translateY(-6px); } }
+      @keyframes pulseDot { 0%, 100% { opacity: 1; } 50% { opacity: 0.35; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes driftA { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(22px, -12px); } }
+      @keyframes driftB { 0%, 100% { transform: translate(0px, 0px); } 50% { transform: translate(-20px, 14px); } }
+      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes revSpin { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes floatY { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes scanMove { 0% { transform: translateY(-10px); opacity: 0; } 15% { opacity: 0.6; } 85% { opacity: 0.6; } 100% { transform: translateY(230px); opacity: 0; } }
+      .p1 { animation: phrase1 11s ease-in-out infinite; }
+      .p2 { animation: phrase2 11s ease-in-out infinite; }
+      .p3 { animation: phrase3 11s ease-in-out infinite; }
+      .pulse { animation: pulseDot 2.2s ease-in-out infinite; }
+      .blink { animation: blink 1s step-end infinite; }
+      .drift-a { animation: driftA 9s ease-in-out infinite; }
+      .drift-b { animation: driftB 11s ease-in-out infinite; }
+      .float-y { animation: floatY 3.4s ease-in-out infinite; }
+    
+    </style>
+    <pattern id="ra-crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.5" fill="#000000" fill-opacity="0.12"/></pattern>
+    <linearGradient id="ra-sun" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FFD700"/>
+      <stop offset="55%" stop-color="#FF2A85"/>
+      <stop offset="100%" stop-color="#52368A"/>
+    </linearGradient>
+    <clipPath id="ra-clip"><rect x="2" y="2" width="896" height="244" rx="4"/></clipPath>
+  </defs>
+
+  <g clip-path="url(#ra-clip)">
+    <rect x="0" y="0" width="900" height="248" fill="#110B1E"/>
+
+    <!-- Synthwave Retro Sunset Disc -->
+    <g transform="translate(746, 128)" opacity="0.88">
+      <circle cx="0" cy="0" r="64" fill="url(#ra-sun)"/>
+      <rect x="-68" y="8" width="136" height="4" fill="#110B1E"/>
+      <rect x="-68" y="19" width="136" height="5" fill="#110B1E"/>
+      <rect x="-68" y="31" width="136" height="6" fill="#110B1E"/>
+      <rect x="-68" y="44" width="136" height="8" fill="#110B1E"/>
+    </g>
+
+    <!-- Perspective Neon Floor -->
+    <line x1="248" y1="186" x2="-180" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="271" y1="186" x2="-110" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="293" y1="186" x2="-40" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="316" y1="186" x2="30" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="338" y1="186" x2="100" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="360" y1="186" x2="170" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="383" y1="186" x2="240" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="405" y1="186" x2="310" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="428" y1="186" x2="380" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="450" y1="186" x2="450" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="472" y1="186" x2="520" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="495" y1="186" x2="590" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="517" y1="186" x2="660" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="540" y1="186" x2="730" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="562" y1="186" x2="800" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="584" y1="186" x2="870" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="607" y1="186" x2="940" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="629" y1="186" x2="1010" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="652" y1="186" x2="1080" y2="248" stroke="#FF2A85" stroke-opacity="0.28" stroke-width="1"/><line x1="0" y1="186" x2="900" y2="186" stroke="#FF2A85" stroke-opacity="0.26" stroke-width="1"/><line x1="0" y1="198" x2="900" y2="198" stroke="#FF2A85" stroke-opacity="0.26" stroke-width="1"/><line x1="0" y1="212" x2="900" y2="212" stroke="#FF2A85" stroke-opacity="0.26" stroke-width="1"/><line x1="0" y1="228" x2="900" y2="228" stroke="#FF2A85" stroke-opacity="0.26" stroke-width="1"/><line x1="0" y1="246" x2="900" y2="246" stroke="#FF2A85" stroke-opacity="0.26" stroke-width="1"/>
+
+    <!-- Arcade Top HUD Bar -->
+    <rect x="0" y="0" width="900" height="32" fill="#1A1130"/>
+    <line x1="0" y1="32" x2="900" y2="32" stroke="#FF2A85" stroke-width="2"/>
+    <text x="24" y="21" class="mono" font-size="12" font-weight="700" fill="#00F5D4">1UP  E9C50</text>
+    <text x="450" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#FFD700">HI-SCORE  00176★  ·  MAX COMBO 69D</text>
+    <text x="876" y="21" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FF2A85">CREDIT 99</text>
+
+    <!-- Pixel Block Emblem + Title -->
+    <text x="40" y="108" class="mono" font-size="52" font-weight="800" letter-spacing="4" fill="#FF2A85">E9C50</text>
+    <text x="37" y="105" class="mono" font-size="52" font-weight="800" letter-spacing="4" fill="#00F5D4">E9C50</text>
+
+    <rect x="262" y="72" width="124" height="28" rx="3" fill="#1A1130" stroke="#FFD700" stroke-width="2"/>
+    <text x="324" y="91" text-anchor="middle" class="mono" font-size="13" font-weight="800" fill="#FFD700">LV.10 DEV</text>
+
+    <!-- Cycling Quest Ticker -->
+    <g transform="translate(40, 144)">
+      <text x="0" y="0" class="mono" font-size="14" font-weight="800" fill="#FFD700">▶</text>
+      <text x="22" y="0" class="mono p1" font-size="14" font-weight="700" fill="#FFF8F0">Java · Go · Rust · Python · Vue Full-Stack Engineer</text>
+      <text x="22" y="0" class="mono p2" font-size="14" font-weight="700" fill="#FFF8F0">Building AI Agents, Multiplayer MMO Games &amp; DevTools</text>
+      <text x="22" y="0" class="mono p3" font-size="14" font-weight="700" fill="#FFF8F0">Shanghai · Coding to make the world a better place</text>
+    </g>
+
+    <text x="40" y="174" class="sans" font-size="13" fill="#C8BAE6">像素游乐场 · 写后端、造 Agent、也亲手锻造多人游戏世界</text>
+
+    <!-- Blinking Press Start -->
+    <rect x="40" y="196" width="368" height="30" rx="2" fill="#1A1130" stroke="#00F5D4" stroke-width="1.8"/>
+    <text x="56" y="216" class="mono" font-size="12.5" font-weight="700" fill="#00F5D4">PRESS START · EXPLORE QUESTS BELOW <tspan class="blink" fill="#FFD700">▼</tspan></text>
+
+    <!-- CRT Scanline overlay -->
+    <rect x="0" y="0" width="900" height="248" fill="url(#ra-crt)"/>
+  </g>
+  <rect x="2" y="2" width="896" height="244" rx="4" fill="none" stroke="#FF2A85" stroke-width="2.5"/>
+  <rect x="6" y="6" width="888" height="236" rx="2" fill="none" stroke="#00F5D4" stroke-opacity="0.4" stroke-width="1"/>
+</svg>

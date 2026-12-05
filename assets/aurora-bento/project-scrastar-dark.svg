@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 164" width="100%" role="img" aria-label="Project ScrastarDoc">
+  <defs>
+    <style>
+      .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="pc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22D3EE"/>
+      <stop offset="100%" stop-color="#A855F7"/>
+    </linearGradient>
+    <clipPath id="pc-clip"><rect x="1" y="1" width="438" height="162" rx="14"/></clipPath>
+    
+  </defs>
+
+  <g clip-path="url(#pc-clip)">
+    <rect x="0" y="0" width="440" height="164" fill="#0D1322"/>
+    <rect x="1" y="1" width="438" height="3.5" rx="2" fill="url(#pc-grad)"/>
+    
+    <rect x="307" y="38" width="115" height="22" rx="6" fill="#152238" stroke="#F59E0B" stroke-opacity="0.6" stroke-width="1"/><text x="364.5" y="53" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#F59E0B">SPACE MMO DOCS</text>
+
+    <!-- Repo Name -->
+    <text x="20" y="56" class="sans" font-size="20" font-weight="800" fill="#F1F5F9">ScrastarDoc</text>
+
+    <!-- Bilingual Descriptions -->
+    <text x="20" y="84" class="sans" font-size="12.2" font-weight="500" fill="#94A3B8">编程驱动太空策略游戏 Scrastar（星际帝国）官方 API 文档</text>
+    <text x="20" y="106" class="mono" font-size="10.5" fill="#64748B">Official API docs for Scrastar, a code-driven space strategy g…</text>
+
+    <!-- Bottom Metadata Bar -->
+    <line x1="20" y1="126" x2="420" y2="126" stroke="#1E2D4A" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="26" cy="144" r="4.5" fill="#3178c6"/>
+    <text x="38" y="148" class="mono" font-size="11.5" font-weight="600" fill="#F1F5F9">TypeScript / Docs</text>
+
+    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#F59E0B">★ 1</text>
+    <text x="342" y="148" text-anchor="end" class="mono" font-size="12" fill="#94A3B8">⑂ 0</text>
+    <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#F59E0B">OPEN ↗</text>
+    
+  </g>
+  <rect x="1" y="1" width="438" height="162" rx="14" fill="none" stroke="#1E2D4A" stroke-width="1.3"/>
+</svg>

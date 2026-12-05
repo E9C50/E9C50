@@ -1,0 +1,3152 @@
+{
+  "login": "E9C50",
+  "name": "E9C50",
+  "bio": "Coding make the world better place!",
+  "location": "China Shanghai",
+  "email": "jasonfu516@outlook.com",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/25317432?s=240&u=357af8d821e30fd00eb666c5f9055a0613e942e9&v=4",
+  "createdAt": "2017-01-24T07:35:13Z",
+  "followers": {
+    "totalCount": 29
+  },
+  "following": {
+    "totalCount": 13
+  },
+  "allRepos": {
+    "totalCount": 28,
+    "nodes": [
+      {
+        "name": "KTV",
+        "description": "KTV系统，C#前后台，Android客户端。播放器使用迅雷开源APlayer播放引擎。",
+        "url": "https://github.com/E9C50/KTV",
+        "homepageUrl": "",
+        "isFork": false,
+        "stargazerCount": 155,
+        "forkCount": 58,
+        "updatedAt": "2026-11-30T15:52:03Z",
+        "primaryLanguage": {
+          "name": "C#",
+          "color": "#7355dd"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 272205,
+              "node": {
+                "name": "C#",
+                "color": "#7355dd"
+              }
+            },
+            {
+              "size": 152018,
+              "node": {
+                "name": "Java",
+                "color": "#b07219"
+              }
+            },
+            {
+              "size": 280,
+              "node": {
+                "name": "Batchfile",
+                "color": "#C1F12E"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "MyBitcoinProject",
+        "description": "一系列关于Bitcoin的小脚本（试图破解钱包秘钥[doge]）",
+        "url": "https://github.com/E9C50/MyBitcoinProject",
+        "homepageUrl": "",
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 1,
+        "updatedAt": "2025-08-21T11:09:41Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 56881,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ET2-AutoDriver",
+        "description": "基于计算机视觉和深度学习，使用pygame模拟手柄操作，实现欧卡2的自动驾驶（未完成，学习AI中...）",
+        "url": "https://github.com/E9C50/ET2-AutoDriver",
+        "homepageUrl": "",
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2023-06-08T04:21:48Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 4332,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "E9C50",
+        "description": null,
+        "url": "https://github.com/E9C50/E9C50",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2026-03-05T15:46:33Z",
+        "primaryLanguage": null,
+        "languages": {
+          "edges": []
+        }
+      },
+      {
+        "name": "FPS-Arrow",
+        "description": "FPS辅助瞄准",
+        "url": "https://github.com/E9C50/FPS-Arrow",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 3,
+        "forkCount": 0,
+        "updatedAt": "2024-11-22T15:31:25Z",
+        "primaryLanguage": {
+          "name": "C#",
+          "color": "#7355dd"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 13185,
+              "node": {
+                "name": "C#",
+                "color": "#7355dd"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "DouZero",
+        "description": "基于kwai/DouZero适配腾讯欢乐斗地主（演示：https://www.bilibili.com/video/BV1xU4y1R7yN）",
+        "url": "https://github.com/E9C50/DouZero",
+        "homepageUrl": "",
+        "isFork": true,
+        "stargazerCount": 2,
+        "forkCount": 0,
+        "updatedAt": "2023-06-08T04:21:40Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 60359,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 547,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "MSSH",
+        "description": "remote ssh server manager in terminal",
+        "url": "https://github.com/E9C50/MSSH",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2023-06-08T04:21:37Z",
+        "primaryLanguage": {
+          "name": "C",
+          "color": "#555555"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 17724,
+              "node": {
+                "name": "C",
+                "color": "#555555"
+              }
+            },
+            {
+              "size": 2891,
+              "node": {
+                "name": "C++",
+                "color": "#f34b7d"
+              }
+            },
+            {
+              "size": 2020,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 144,
+              "node": {
+                "name": "CMake",
+                "color": "#DA3434"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "quark-n",
+        "description": null,
+        "url": "https://github.com/E9C50/quark-n",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2023-06-08T04:21:36Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 6695,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "FivemCnBan",
+        "description": null,
+        "url": "https://github.com/E9C50/FivemCnBan",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 2,
+        "forkCount": 0,
+        "updatedAt": "2024-10-03T01:22:24Z",
+        "primaryLanguage": {
+          "name": "Lua",
+          "color": "#000080"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 3055,
+              "node": {
+                "name": "Lua",
+                "color": "#000080"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Screeps",
+        "description": null,
+        "url": "https://github.com/E9C50/Screeps",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2024-12-12T01:29:30Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 43685,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ScreepsV2",
+        "description": null,
+        "url": "https://github.com/E9C50/ScreepsV2",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2025-01-05T07:20:36Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 268160,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 14912,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "SimpleBlockChain",
+        "description": "A simple blockchain system implemented in Java",
+        "url": "https://github.com/E9C50/SimpleBlockChain",
+        "homepageUrl": "",
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2025-09-13T16:02:05Z",
+        "primaryLanguage": {
+          "name": "Java",
+          "color": "#b07219"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 25762,
+              "node": {
+                "name": "Java",
+                "color": "#b07219"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "NovelAgent",
+        "description": "An AI novel creation agent",
+        "url": "https://github.com/E9C50/NovelAgent",
+        "homepageUrl": "",
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2025-09-16T19:24:35Z",
+        "primaryLanguage": {
+          "name": "Vue",
+          "color": "#41b883"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 121590,
+              "node": {
+                "name": "Vue",
+                "color": "#41b883"
+              }
+            },
+            {
+              "size": 35821,
+              "node": {
+                "name": "Java",
+                "color": "#b07219"
+              }
+            },
+            {
+              "size": 22964,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 370,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "JavaStudy",
+        "description": null,
+        "url": "https://github.com/E9C50/JavaStudy",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2025-09-13T15:59:39Z",
+        "primaryLanguage": {
+          "name": "Java",
+          "color": "#b07219"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 28583,
+              "node": {
+                "name": "Java",
+                "color": "#b07219"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ecos",
+        "description": null,
+        "url": "https://github.com/E9C50/ecos",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2025-09-14T19:34:36Z",
+        "primaryLanguage": {
+          "name": "Rust",
+          "color": "#dea584"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 3732,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ecuams",
+        "description": null,
+        "url": "https://github.com/E9C50/ecuams",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2025-09-15T00:50:09Z",
+        "primaryLanguage": {
+          "name": "Vue",
+          "color": "#41b883"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 121369,
+              "node": {
+                "name": "Vue",
+                "color": "#41b883"
+              }
+            },
+            {
+              "size": 67707,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            },
+            {
+              "size": 14501,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 12299,
+              "node": {
+                "name": "SCSS",
+                "color": "#c6538c"
+              }
+            },
+            {
+              "size": 381,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "vid",
+        "description": "是否厌倦了Docker中没有vim？是否厌倦了修改配置文件要手动复制出来改完再复制回去？这个小工具将帮你全自动处理！",
+        "url": "https://github.com/E9C50/vid",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 2,
+        "forkCount": 1,
+        "updatedAt": "2025-10-08T21:38:42Z",
+        "primaryLanguage": {
+          "name": "Go",
+          "color": "#00ADD8"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 3031,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "invest-code",
+        "description": "多人在线MMO代码全自动擦弹小游戏",
+        "url": "https://github.com/E9C50/invest-code",
+        "homepageUrl": "http://ddns.fxcodeo.com:20001/",
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2025-10-09T11:49:11Z",
+        "primaryLanguage": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 44877,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 30978,
+              "node": {
+                "name": "Vue",
+                "color": "#41b883"
+              }
+            },
+            {
+              "size": 1362,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 371,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "trustgame",
+        "description": "《信任的进化》多人在线MMO版",
+        "url": "https://github.com/E9C50/trustgame",
+        "homepageUrl": "http://ddns.fxcodeo.com:20002/",
+        "isFork": false,
+        "stargazerCount": 4,
+        "forkCount": 1,
+        "updatedAt": "2026-09-14T21:46:46Z",
+        "primaryLanguage": {
+          "name": "Vue",
+          "color": "#41b883"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 127714,
+              "node": {
+                "name": "Vue",
+                "color": "#41b883"
+              }
+            },
+            {
+              "size": 44222,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            },
+            {
+              "size": 6001,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 366,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ScrastarDoc",
+        "description": null,
+        "url": "https://github.com/E9C50/ScrastarDoc",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2025-11-02T06:07:37Z",
+        "primaryLanguage": {
+          "name": "CSS",
+          "color": "#663399"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 10630,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 6304,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "openclaw-napcat-plugin",
+        "description": null,
+        "url": "https://github.com/E9C50/openclaw-napcat-plugin",
+        "homepageUrl": null,
+        "isFork": true,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2026-03-11T02:17:37Z",
+        "primaryLanguage": {
+          "name": "TypeScript",
+          "color": "#3178c6"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 38261,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "Auto-Company",
+        "description": "An auto-company works for 24/7 on your own PC - Windows/Linux/macOS.",
+        "url": "https://github.com/E9C50/Auto-Company",
+        "homepageUrl": "",
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-02-22T06:00:20Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 175130,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 60373,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 38938,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            },
+            {
+              "size": 35435,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            },
+            {
+              "size": 25117,
+              "node": {
+                "name": "PowerShell",
+                "color": "#012456"
+              }
+            },
+            {
+              "size": 12132,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 3094,
+              "node": {
+                "name": "Makefile",
+                "color": "#427819"
+              }
+            },
+            {
+              "size": 2804,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "qq-farm-bot",
+        "description": "基于 Node.js + Vue 3 构建的 QQ 农场自动化工具，支持多账号同时管理，提供 Web 可视化面板，实现种植、收获、偷菜、任务领取、仓库出售等全流程自动化。",
+        "url": "https://github.com/E9C50/qq-farm-bot",
+        "homepageUrl": null,
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-03-02T14:29:00Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 241993,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 134411,
+              "node": {
+                "name": "Vue",
+                "color": "#41b883"
+              }
+            },
+            {
+              "size": 902,
+              "node": {
+                "name": "Dockerfile",
+                "color": "#384d54"
+              }
+            },
+            {
+              "size": 296,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "codex-switcher",
+        "description": "A Desktop Application for Managing Multiple OpenAI Codex CLI Accounts",
+        "url": "https://github.com/E9C50/codex-switcher",
+        "homepageUrl": "",
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-03-06T14:01:20Z",
+        "primaryLanguage": {
+          "name": "Rust",
+          "color": "#dea584"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 87225,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            },
+            {
+              "size": 63660,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 364,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            },
+            {
+              "size": 349,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            },
+            {
+              "size": 23,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "EveJS",
+        "description": null,
+        "url": "https://github.com/E9C50/EveJS",
+        "homepageUrl": null,
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-08-28T05:09:23Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 15274798,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 390240,
+              "node": {
+                "name": "PowerShell",
+                "color": "#012456"
+              }
+            },
+            {
+              "size": 315864,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            },
+            {
+              "size": 202016,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 129227,
+              "node": {
+                "name": "Batchfile",
+                "color": "#C1F12E"
+              }
+            },
+            {
+              "size": 13099,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            },
+            {
+              "size": 3828,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 2251,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "ARTEX",
+        "description": null,
+        "url": "https://github.com/E9C50/ARTEX",
+        "homepageUrl": null,
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 1,
+        "updatedAt": "2026-10-08T13:57:56Z",
+        "primaryLanguage": {
+          "name": "Go",
+          "color": "#00ADD8"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 3324371,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            },
+            {
+              "size": 2087641,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 79119,
+              "node": {
+                "name": "PLpgSQL",
+                "color": "#336790"
+              }
+            },
+            {
+              "size": 30436,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            },
+            {
+              "size": 29919,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 23968,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 19546,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 2584,
+              "node": {
+                "name": "Dockerfile",
+                "color": "#384d54"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "PCL",
+        "description": "Minecraft 启动器 Plain Craft Launcher（PCL）。",
+        "url": "https://github.com/E9C50/PCL",
+        "homepageUrl": "https://meloong.com/PCL",
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-10-22T00:59:49Z",
+        "primaryLanguage": {
+          "name": "Visual Basic .NET",
+          "color": "#945db7"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 2222027,
+              "node": {
+                "name": "Visual Basic .NET",
+                "color": "#945db7"
+              }
+            },
+            {
+              "size": 48185,
+              "node": {
+                "name": "C#",
+                "color": "#7355dd"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "VIctory-Belobug-AMD",
+        "description": null,
+        "url": "https://github.com/E9C50/VIctory-Belobug-AMD",
+        "homepageUrl": null,
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-11-27T14:19:13Z",
+        "primaryLanguage": {
+          "name": "Rust",
+          "color": "#dea584"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 8119322,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            },
+            {
+              "size": 3077,
+              "node": {
+                "name": "PowerShell",
+                "color": "#012456"
+              }
+            },
+            {
+              "size": 128,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
+  "contributionsCollection": {
+    "totalCommitContributions": 1,
+    "totalPullRequestContributions": 8,
+    "totalIssueContributions": 1,
+    "totalRepositoryContributions": 8,
+    "restrictedContributionsCount": 339,
+    "contributionCalendar": {
+      "totalContributions": 357,
+      "weeks": [
+        {
+          "contributionDays": [
+            {
+              "date": "2025-11-30",
+              "contributionCount": 3,
+              "weekday": 0
+            },
+            {
+              "date": "2025-12-01",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2025-12-02",
+              "contributionCount": 4,
+              "weekday": 2
+            },
+            {
+              "date": "2025-12-03",
+              "contributionCount": 3,
+              "weekday": 3
+            },
+            {
+              "date": "2025-12-04",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2025-12-05",
+              "contributionCount": 4,
+              "weekday": 5
+            },
+            {
+              "date": "2025-12-06",
+              "contributionCount": 3,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2025-12-07",
+              "contributionCount": 4,
+              "weekday": 0
+            },
+            {
+              "date": "2025-12-08",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2025-12-09",
+              "contributionCount": 3,
+              "weekday": 2
+            },
+            {
+              "date": "2025-12-10",
+              "contributionCount": 4,
+              "weekday": 3
+            },
+            {
+              "date": "2025-12-11",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2025-12-12",
+              "contributionCount": 1,
+              "weekday": 5
+            },
+            {
+              "date": "2025-12-13",
+              "contributionCount": 3,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2025-12-14",
+              "contributionCount": 3,
+              "weekday": 0
+            },
+            {
+              "date": "2025-12-15",
+              "contributionCount": 3,
+              "weekday": 1
+            },
+            {
+              "date": "2025-12-16",
+              "contributionCount": 4,
+              "weekday": 2
+            },
+            {
+              "date": "2025-12-17",
+              "contributionCount": 3,
+              "weekday": 3
+            },
+            {
+              "date": "2025-12-18",
+              "contributionCount": 3,
+              "weekday": 4
+            },
+            {
+              "date": "2025-12-19",
+              "contributionCount": 3,
+              "weekday": 5
+            },
+            {
+              "date": "2025-12-20",
+              "contributionCount": 4,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2025-12-21",
+              "contributionCount": 3,
+              "weekday": 0
+            },
+            {
+              "date": "2025-12-22",
+              "contributionCount": 3,
+              "weekday": 1
+            },
+            {
+              "date": "2025-12-23",
+              "contributionCount": 4,
+              "weekday": 2
+            },
+            {
+              "date": "2025-12-24",
+              "contributionCount": 3,
+              "weekday": 3
+            },
+            {
+              "date": "2025-12-25",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2025-12-26",
+              "contributionCount": 4,
+              "weekday": 5
+            },
+            {
+              "date": "2025-12-27",
+              "contributionCount": 4,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2025-12-28",
+              "contributionCount": 3,
+              "weekday": 0
+            },
+            {
+              "date": "2025-12-29",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2025-12-30",
+              "contributionCount": 2,
+              "weekday": 2
+            },
+            {
+              "date": "2025-12-31",
+              "contributionCount": 3,
+              "weekday": 3
+            },
+            {
+              "date": "2026-01-01",
+              "contributionCount": 3,
+              "weekday": 4
+            },
+            {
+              "date": "2026-01-02",
+              "contributionCount": 5,
+              "weekday": 5
+            },
+            {
+              "date": "2026-01-03",
+              "contributionCount": 3,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-04",
+              "contributionCount": 2,
+              "weekday": 0
+            },
+            {
+              "date": "2026-01-05",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2026-01-06",
+              "contributionCount": 3,
+              "weekday": 2
+            },
+            {
+              "date": "2026-01-07",
+              "contributionCount": 4,
+              "weekday": 3
+            },
+            {
+              "date": "2026-01-08",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2026-01-09",
+              "contributionCount": 4,
+              "weekday": 5
+            },
+            {
+              "date": "2026-01-10",
+              "contributionCount": 3,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-11",
+              "contributionCount": 3,
+              "weekday": 0
+            },
+            {
+              "date": "2026-01-12",
+              "contributionCount": 3,
+              "weekday": 1
+            },
+            {
+              "date": "2026-01-13",
+              "contributionCount": 3,
+              "weekday": 2
+            },
+            {
+              "date": "2026-01-14",
+              "contributionCount": 4,
+              "weekday": 3
+            },
+            {
+              "date": "2026-01-15",
+              "contributionCount": 3,
+              "weekday": 4
+            },
+            {
+              "date": "2026-01-16",
+              "contributionCount": 4,
+              "weekday": 5
+            },
+            {
+              "date": "2026-01-17",
+              "contributionCount": 4,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-18",
+              "contributionCount": 4,
+              "weekday": 0
+            },
+            {
+              "date": "2026-01-19",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2026-01-20",
+              "contributionCount": 3,
+              "weekday": 2
+            },
+            {
+              "date": "2026-01-21",
+              "contributionCount": 4,
+              "weekday": 3
+            },
+            {
+              "date": "2026-01-22",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2026-01-23",
+              "contributionCount": 3,
+              "weekday": 5
+            },
+            {
+              "date": "2026-01-24",
+              "contributionCount": 3,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-01-25",
+              "contributionCount": 4,
+              "weekday": 0
+            },
+            {
+              "date": "2026-01-26",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2026-01-27",
+              "contributionCount": 4,
+              "weekday": 2
+            },
+            {
+              "date": "2026-01-28",
+              "contributionCount": 3,
+              "weekday": 3
+            },
+            {
+              "date": "2026-01-29",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2026-01-30",
+              "contributionCount": 4,
+              "weekday": 5
+            },
+            {
+              "date": "2026-01-31",
+              "contributionCount": 3,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-01",
+              "contributionCount": 2,
+              "weekday": 0
+            },
+            {
+              "date": "2026-02-02",
+              "contributionCount": 1,
+              "weekday": 1
+            },
+            {
+              "date": "2026-02-03",
+              "contributionCount": 4,
+              "weekday": 2
+            },
+            {
+              "date": "2026-02-04",
+              "contributionCount": 2,
+              "weekday": 3
+            },
+            {
+              "date": "2026-02-05",
+              "contributionCount": 4,
+              "weekday": 4
+            },
+            {
+              "date": "2026-02-06",
+              "contributionCount": 1,
+              "weekday": 5
+            },
+            {
+              "date": "2026-02-07",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-08",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-02-09",
+              "contributionCount": 4,
+              "weekday": 1
+            },
+            {
+              "date": "2026-02-10",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-02-11",
+              "contributionCount": 2,
+              "weekday": 3
+            },
+            {
+              "date": "2026-02-12",
+              "contributionCount": 8,
+              "weekday": 4
+            },
+            {
+              "date": "2026-02-13",
+              "contributionCount": 1,
+              "weekday": 5
+            },
+            {
+              "date": "2026-02-14",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-15",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-02-16",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-02-17",
+              "contributionCount": 4,
+              "weekday": 2
+            },
+            {
+              "date": "2026-02-18",
+              "contributionCount": 8,
+              "weekday": 3
+            },
+            {
+              "date": "2026-02-19",
+              "contributionCount": 13,
+              "weekday": 4
+            },
+            {
+              "date": "2026-02-20",
+              "contributionCount": 37,
+              "weekday": 5
+            },
+            {
+              "date": "2026-02-21",
+              "contributionCount": 1,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-02-22",
+              "contributionCount": 1,
+              "weekday": 0
+            },
+            {
+              "date": "2026-02-23",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-02-24",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-02-25",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-02-26",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-02-27",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-02-28",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-01",
+              "contributionCount": 1,
+              "weekday": 0
+            },
+            {
+              "date": "2026-03-02",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-03-03",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-03-04",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-03-05",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-03-06",
+              "contributionCount": 3,
+              "weekday": 5
+            },
+            {
+              "date": "2026-03-07",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-08",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-03-09",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-03-10",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-03-11",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-03-12",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-03-13",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-03-14",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-15",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-03-16",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-03-17",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-03-18",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-03-19",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-03-20",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-03-21",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-22",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-03-23",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-03-24",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-03-25",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-03-26",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-03-27",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-03-28",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-03-29",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-03-30",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-03-31",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-04-01",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-04-02",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-04-03",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-04-04",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-05",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-04-06",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-04-07",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-04-08",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-04-09",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-04-10",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-04-11",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-12",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-04-13",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-04-14",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-04-15",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-04-16",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-04-17",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-04-18",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-19",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-04-20",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-04-21",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-04-22",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-04-23",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-04-24",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-04-25",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-04-26",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-04-27",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-04-28",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-04-29",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-04-30",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-05-01",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-05-02",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-03",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-05-04",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-05-05",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-05-06",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-05-07",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-05-08",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-05-09",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-10",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-05-11",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-05-12",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-05-13",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-05-14",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-05-15",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-05-16",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-17",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-05-18",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-05-19",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-05-20",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-05-21",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-05-22",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-05-23",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-24",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-05-25",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-05-26",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-05-27",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-05-28",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-05-29",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-05-30",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-05-31",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-06-01",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-06-02",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-06-03",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-06-04",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-06-05",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-06-06",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-07",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-06-08",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-06-09",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-06-10",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-06-11",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-06-12",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-06-13",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-14",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-06-15",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-06-16",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-06-17",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-06-18",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-06-19",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-06-20",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-21",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-06-22",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-06-23",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-06-24",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-06-25",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-06-26",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-06-27",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-06-28",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-06-29",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-06-30",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-07-01",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-07-02",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-07-03",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-07-04",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-05",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-07-06",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-07-07",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-07-08",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-07-09",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-07-10",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-07-11",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-12",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-07-13",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-07-14",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-07-15",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-07-16",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-07-17",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-07-18",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-19",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-07-20",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-07-21",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-07-22",
+              "contributionCount": 3,
+              "weekday": 3
+            },
+            {
+              "date": "2026-07-23",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-07-24",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-07-25",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-07-26",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-07-27",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-07-28",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-07-29",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-07-30",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-07-31",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-08-01",
+              "contributionCount": 7,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-02",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-08-03",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-08-04",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-08-05",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-08-06",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-08-07",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-08-08",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-09",
+              "contributionCount": 1,
+              "weekday": 0
+            },
+            {
+              "date": "2026-08-10",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-08-11",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-08-12",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-08-13",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-08-14",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-08-15",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-16",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-08-17",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-08-18",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-08-19",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-08-20",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-08-21",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-08-22",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-23",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-08-24",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-08-25",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-08-26",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-08-27",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-08-28",
+              "contributionCount": 1,
+              "weekday": 5
+            },
+            {
+              "date": "2026-08-29",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-08-30",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-08-31",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-09-01",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-09-02",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-09-03",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-09-04",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-09-05",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-06",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-09-07",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-09-08",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-09-09",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-09-10",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-09-11",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-09-12",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-13",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-09-14",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-09-15",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-09-16",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-09-17",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-09-18",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-09-19",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-20",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-09-21",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-09-22",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-09-23",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-09-24",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-09-25",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-09-26",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-09-27",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-09-28",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-09-29",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-09-30",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-10-01",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-10-02",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-10-03",
+              "contributionCount": 1,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-04",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-10-05",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-10-06",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-10-07",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-10-08",
+              "contributionCount": 1,
+              "weekday": 4
+            },
+            {
+              "date": "2026-10-09",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-10-10",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-11",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-10-12",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-10-13",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-10-14",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-10-15",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-10-16",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-10-17",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-18",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-10-19",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-10-20",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-10-21",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-10-22",
+              "contributionCount": 1,
+              "weekday": 4
+            },
+            {
+              "date": "2026-10-23",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-10-24",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-10-25",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-10-26",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-10-27",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-10-28",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-10-29",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-10-30",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-10-31",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-01",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-11-02",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-11-03",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-11-04",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-11-05",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-11-06",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-11-07",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-08",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-11-09",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-11-10",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-11-11",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-11-12",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-11-13",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-11-14",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-15",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-11-16",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-11-17",
+              "contributionCount": 0,
+              "weekday": 2
+            },
+            {
+              "date": "2026-11-18",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-11-19",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-11-20",
+              "contributionCount": 0,
+              "weekday": 5
+            },
+            {
+              "date": "2026-11-21",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-22",
+              "contributionCount": 0,
+              "weekday": 0
+            },
+            {
+              "date": "2026-11-23",
+              "contributionCount": 0,
+              "weekday": 1
+            },
+            {
+              "date": "2026-11-24",
+              "contributionCount": 1,
+              "weekday": 2
+            },
+            {
+              "date": "2026-11-25",
+              "contributionCount": 0,
+              "weekday": 3
+            },
+            {
+              "date": "2026-11-26",
+              "contributionCount": 0,
+              "weekday": 4
+            },
+            {
+              "date": "2026-11-27",
+              "contributionCount": 1,
+              "weekday": 5
+            },
+            {
+              "date": "2026-11-28",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-11-29",
+              "contributionCount": 2,
+              "weekday": 0
+            },
+            {
+              "date": "2026-11-30",
+              "contributionCount": 2,
+              "weekday": 1
+            },
+            {
+              "date": "2026-12-01",
+              "contributionCount": 1,
+              "weekday": 2
+            },
+            {
+              "date": "2026-12-02",
+              "contributionCount": 5,
+              "weekday": 3
+            },
+            {
+              "date": "2026-12-03",
+              "contributionCount": 1,
+              "weekday": 4
+            },
+            {
+              "date": "2026-12-04",
+              "contributionCount": 14,
+              "weekday": 5
+            },
+            {
+              "date": "2026-12-05",
+              "contributionCount": 0,
+              "weekday": 6
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

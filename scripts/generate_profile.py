@@ -1,0 +1,274 @@
+#!/usr/bin/env python3
+"""Master generator for E9C50's 4-theme GitHub Profile README & Animated SVGs.
+
+Usage:
+  python3 scripts/generate_profile.py                   # Live GraphQL fetch -> all 4 themes + active README
+  python3 scripts/generate_profile.py --offline         # Re-render from data/profile_cache.json
+  python3 scripts/generate_profile.py --theme cosmic-holo --set-active
+"""
+
+from __future__ import annotations
+
+import argparse
+import json
+import sys
+from pathlib import Path
+from typing import Any
+from urllib.parse import quote
+
+ROOT = Path(__file__).resolve().parent.parent
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+
+from fetch_data import build_profile_context
+from svg_primary import render_hero, render_profile_card, render_telemetry
+from svg_widgets import (
+    render_action_button,
+    render_contrib_3d,
+    render_footer,
+    render_guestbook,
+    render_project_card,
+    render_snake,
+    render_tech_stack,
+)
+from theme_config import THEME_ORDER, THEMES
+
+ACTIVE_CONFIG_PATH = ROOT / "data" / "active_theme.json"
+ALL_MODULES = [
+    "hero",
+    "profile",
+    "telemetry",
+    "snake",
+    "contrib3d",
+    "tech",
+    "projects",
+    "guestbook",
+    "footer",
+]
+
+
+def load_active_config() -> dict[str, Any]:
+    if ACTIVE_CONFIG_PATH.exists():
+        return json.loads(ACTIVE_CONFIG_PATH.read_text(encoding="utf-8"))
+    return {"theme": "aurora-bento", "modules": list(ALL_MODULES)}
+
+
+def save_active_config(cfg: dict[str, Any]) -> None:
+    ACTIVE_CONFIG_PATH.parent.mkdir(parents=True, exist_ok=True)
+    ACTIVE_CONFIG_PATH.write_text(json.dumps(cfg, indent=2, ensure_ascii=False) + "\n", encoding="utf-8")
+
+
+def picture_tag(dark_path: str, light_path: str, alt: str, width: str = "100%") -> str:
+    return (
+        "<picture>\n"
+        f'  <source media="(prefers-color-scheme: dark)" srcset="{dark_path}">\n'
+        f'  <source media="(prefers-color-scheme: light)" srcset="{light_path}">\n'
+        f'  <img alt="{alt}" src="{dark_path}" width="{width}">\n'
+        "</picture>"
+    )
+
+
+def generate_theme_svgs(theme_id: str, ctx: dict[str, Any]) -> None:
+    out_dir = ROOT / "assets" / theme_id
+    out_dir.mkdir(parents=True, exist_ok=True)
+
+    for mode in ("dark", "light"):
+        (out_dir / f"hero-{mode}.svg").write_text(render_hero(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"profile-{mode}.svg").write_text(render_profile_card(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"telemetry-{mode}.svg").write_text(render_telemetry(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"snake-{mode}.svg").write_text(render_snake(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"contrib3d-{mode}.svg").write_text(render_contrib_3d(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"tech-{mode}.svg").write_text(render_tech_stack(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"guestbook-{mode}.svg").write_text(render_guestbook(theme_id, mode, ctx), encoding="utf-8")
+        (out_dir / f"footer-{mode}.svg").write_text(render_footer(theme_id, mode, ctx), encoding="utf-8")
+
+        for old_proj in out_dir.glob(f"project-*-{mode}.svg"):
+            old_proj.unlink()
+
+        for idx, proj in enumerate(ctx["featured"]):
+            (out_dir / f"project-{proj['key']}-{mode}.svg").write_text(
+                render_project_card(theme_id, mode, proj, idx), encoding="utf-8"
+            )
+
+        # Unified clickable interactive buttons
+        (out_dir / f"btn-sign-{mode}.svg").write_text(
+            render_action_button(theme_id, mode, "⚡", "赛博签到 · Sign Guestbook", "accent1"),
+            encoding="utf-8",
+        )
+        (out_dir / f"btn-coin-{mode}.svg").write_text(
+            render_action_button(theme_id, mode, "🪙", "投币点赞 · Drop a Coin", "accent3"),
+            encoding="utf-8",
+        )
+        (out_dir / f"btn-mail-{mode}.svg").write_text(
+            render_action_button(theme_id, mode, "✉️", "联系我 · Email E9C50", "accent2"),
+            encoding="utf-8",
+        )
+
+
+def build_readme_markdown(
+    theme_id: str,
+    ctx: dict[str, Any],
+    modules: list[str],
+    asset_prefix: str = "./assets",
+) -> str:
+    t = THEMES[theme_id]
+    base = f"{asset_prefix}/{theme_id}"
+    login = ctx["login"]
+
+    sign_url = (
+        f"https://github.com/{login}/{login}/issues/new?"
+        f"labels=guestbook&title={quote('⚡ 赛博签到 | Say Hi to E9C50')}&"
+        f"body={quote('在这里写下你想说的一句话（提交后 GitHub Action 会自动把你的 ID 和留言刻录到主页墙上并关闭本 Issue）：')}"
+    )
+    coin_url = (
+        f"https://github.com/{login}/{login}/issues/new?"
+        f"labels=checkin&title={quote('🪙 投币 +1 | Drop a Coin!')}&"
+        f"body={quote('路过投个币！可顺便留下一句话（直接点击 Submit new issue 即可自动生效）')}"
+    )
+    mail_url = f"mailto:{ctx['email']}"
+
+    parts: list[str] = [
+        f"<!-- Theme: {theme_id} ({t['name_zh']}) | Auto-generated by scripts/generate_profile.py -->\n"
+    ]
+
+    if "hero" in modules:
+        parts.append(
+            "<!-- MODULE:hero:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/hero-dark.svg', f'{base}/hero-light.svg', 'E9C50 Hero Banner')}\n"
+            "</div>\n"
+            "<!-- MODULE:hero:END -->"
+        )
+
+    if "profile" in modules:
+        parts.append(
+            "<!-- MODULE:profile:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/profile-dark.svg', f'{base}/profile-light.svg', 'E9C50 Profile Card')}\n"
+            "</div>\n"
+            "<!-- MODULE:profile:END -->"
+        )
+
+    if "telemetry" in modules:
+        parts.append(
+            "<!-- MODULE:telemetry:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/telemetry-dark.svg', f'{base}/telemetry-light.svg', 'E9C50 Live Telemetry Dashboard')}\n"
+            "</div>\n"
+            "<!-- MODULE:telemetry:END -->"
+        )
+
+    if "snake" in modules:
+        parts.append(
+            "<!-- MODULE:snake:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/snake-dark.svg', f'{base}/snake-light.svg', 'E9C50 Contribution Snake Animation')}\n"
+            "</div>\n"
+            "<!-- MODULE:snake:END -->"
+        )
+
+    if "contrib3d" in modules:
+        parts.append(
+            "<!-- MODULE:contrib3d:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/contrib3d-dark.svg', f'{base}/contrib3d-light.svg', 'E9C50 3D Isometric Contribution Skyline')}\n"
+            "</div>\n"
+            "<!-- MODULE:contrib3d:END -->"
+        )
+
+    if "projects" in modules:
+        proj_rows = []
+        featured = ctx["featured"]
+        for i in range(0, len(featured), 2):
+            pair = featured[i : i + 2]
+            row_links = []
+            for pr in pair:
+                pic = picture_tag(
+                    f"{base}/project-{pr['key']}-dark.svg",
+                    f"{base}/project-{pr['key']}-light.svg",
+                    f"{pr['repo']} — {pr['summary_en']}",
+                    width="49%",
+                )
+                row_links.append(f'<a href="{pr["url"]}">\n{pic}\n</a>')
+            proj_rows.append('<p align="center">\n' + "\n".join(row_links) + "\n</p>")
+
+        parts.append(
+            "<!-- MODULE:projects:START -->\n"
+            '<h3 align="center">Featured Works · 精选开源作品</h3>\n\n'
+            + "\n".join(proj_rows)
+            + "\n<!-- MODULE:projects:END -->"
+        )
+
+    if "tech" in modules:
+        parts.append(
+            "<!-- MODULE:tech:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/tech-dark.svg', f'{base}/tech-light.svg', 'E9C50 Tech Stack Matrix')}\n"
+            "</div>\n"
+            "<!-- MODULE:tech:END -->"
+        )
+
+    if "guestbook" in modules:
+        btn_sign = picture_tag(f"{base}/btn-sign-dark.svg", f"{base}/btn-sign-light.svg", "Sign Guestbook", width="256")
+        btn_coin = picture_tag(f"{base}/btn-coin-dark.svg", f"{base}/btn-coin-light.svg", "Drop a Coin", width="256")
+        btn_mail = picture_tag(f"{base}/btn-mail-dark.svg", f"{base}/btn-mail-light.svg", "Email E9C50", width="256")
+        parts.append(
+            "<!-- MODULE:guestbook:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/guestbook-dark.svg', f'{base}/guestbook-light.svg', 'E9C50 Cyber Guestbook')}\n"
+            "</div>\n\n"
+            '<p align="center">\n'
+            f'  <a href="{sign_url}">\n{btn_sign}\n  </a>\n'
+            f'  <a href="{coin_url}">\n{btn_coin}\n  </a>\n'
+            f'  <a href="{mail_url}">\n{btn_mail}\n  </a>\n'
+            "</p>\n"
+            "<!-- MODULE:guestbook:END -->"
+        )
+
+    if "footer" in modules:
+        parts.append(
+            "<!-- MODULE:footer:START -->\n"
+            '<div align="center">\n'
+            f"{picture_tag(f'{base}/footer-dark.svg', f'{base}/footer-light.svg', 'E9C50 Footer')}\n"
+            "</div>\n"
+            "<!-- MODULE:footer:END -->"
+        )
+
+    return "\n\n".join(parts) + "\n"
+
+
+def main() -> None:
+    parser = argparse.ArgumentParser(description="Generate E9C50 GitHub Profile SVGs & READMEs.")
+    parser.add_argument("--login", default="E9C50", help="GitHub username")
+    parser.add_argument("--offline", action="store_true", help="Use cached data/profile_cache.json")
+    parser.add_argument("--theme", choices=THEME_ORDER, help="Optional: only render this theme or set active")
+    parser.add_argument("--set-active", action="store_true", help="Set --theme as active root README.md")
+    args = parser.parse_args()
+
+    ctx = build_profile_context(login=args.login, offline=args.offline)
+    cfg = load_active_config()
+    if args.theme and args.set_active:
+        cfg["theme"] = args.theme
+        save_active_config(cfg)
+    elif not ACTIVE_CONFIG_PATH.exists():
+        save_active_config(cfg)
+
+    targets = [args.theme] if (args.theme and not args.set_active) else THEME_ORDER
+    for tid in targets:
+        generate_theme_svgs(tid, ctx)
+        theme_readme_dir = ROOT / "themes" / tid
+        theme_readme_dir.mkdir(parents=True, exist_ok=True)
+        # Inside themes/<tid>/README.md, point assets to ../../assets so GitHub previews it directly!
+        md_preview = build_readme_markdown(tid, ctx, ALL_MODULES, asset_prefix="../../assets")
+        (theme_readme_dir / "README.md").write_text(md_preview, encoding="utf-8")
+        print(f"[ok] Rendered theme: {tid} ({THEMES[tid]['name_zh']})")
+
+    # Always refresh root README.md with active theme & enabled modules
+    active_theme = cfg.get("theme", "aurora-bento")
+    active_modules = cfg.get("modules", list(ALL_MODULES))
+    root_md = build_readme_markdown(active_theme, ctx, active_modules, asset_prefix="./assets")
+    (ROOT / "README.md").write_text(root_md, encoding="utf-8")
+    print(f"[ok] Updated root README.md -> theme={active_theme}, modules={','.join(active_modules)}")
+
+
+if __name__ == "__main__":
+    main()

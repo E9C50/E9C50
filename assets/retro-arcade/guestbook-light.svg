@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 222" width="100%" role="img" aria-label="E9C50 Cyber Guestbook">
+  <defs>
+    <style>
+      .sans { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <pattern id="ra-gb-crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.5" fill="#000000" fill-opacity="0.03"/></pattern>
+  </defs>
+  <rect x="1" y="1" width="898" height="220" rx="4" fill="#FFFFFF" stroke="#B794F4" stroke-width="1.3"/>
+  
+
+  <!-- Header & Counters -->
+  <text x="24" y="36" class="mono" font-size="12" font-weight="700" letter-spacing="0.9" fill="#D90467">[ INSERT COIN · HIGH-SCORE GUESTBOOK // 投币留名榜 ]</text>
+  <rect x="616" y="18" width="124" height="24" rx="12" fill="#F6EEFF" stroke="#B794F4" stroke-width="1"/>
+  <text x="678" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#C47D00">🪙 1 COINS</text>
+  <rect x="750" y="18" width="126" height="24" rx="12" fill="#F6EEFF" stroke="#B794F4" stroke-width="1"/>
+  <text x="813" y="34" text-anchor="middle" class="mono" font-size="11" font-weight="700" fill="#008B74">⚡ 1 CHECK-INS</text>
+
+  <text x="24" y="64" class="sans" font-size="12.5" fill="#524175">点击下方交互按钮发起 Issue，GitHub Action 会自动把你的 ID 和留言实时刻录到这面墙上！</text>
+
+  <rect x="24" y="80" width="852" height="30" rx="4" fill="#F6EEFF" stroke="#B794F4" stroke-opacity="0.75" stroke-width="1"/><text x="38" y="99" class="mono" font-size="11.5" font-weight="700" fill="#008B74">⚡ @E9C50</text><text x="164" y="99" class="sans" font-size="12" fill="#1E1338">Welcome to my GitHub space! Drop a coin or sign the guestbook below.</text><text x="862" y="99" text-anchor="end" class="mono" font-size="10.5" fill="#7A699E">2026-12-04</text><rect x="24" y="116" width="852" height="30" rx="4" fill="#FFF9F2" fill-opacity="0.55" stroke="#B794F4" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 4"/><text x="38" y="135" class="mono" font-size="11" fill="#7A699E">[ SLOT #02 ]</text><text x="164" y="135" class="sans" font-size="11.5" fill="#7A699E">等待下一位访客签到 · Click &#x27;Sign Guestbook&#x27; below to claim this slot</text><text x="862" y="135" text-anchor="end" class="mono" font-size="10.5" fill="#7A699E">OPEN</text><rect x="24" y="152" width="852" height="30" rx="4" fill="#FFF9F2" fill-opacity="0.55" stroke="#B794F4" stroke-opacity="0.55" stroke-width="1" stroke-dasharray="4 4"/><text x="38" y="171" class="mono" font-size="11" fill="#7A699E">[ SLOT #03 ]</text><text x="164" y="171" class="sans" font-size="11.5" fill="#7A699E">路过投个币吧 · Click &#x27;Drop a Coin&#x27; below to leave your mark on this wall</text><text x="862" y="171" text-anchor="end" class="mono" font-size="10.5" fill="#7A699E">OPEN</text>
+
+  <text x="450" y="206" text-anchor="middle" class="mono" font-size="11" fill="#008B74">▼ CLICK THE INTERACTIVE ACTION BUTTONS BELOW TO SIGN OR DROP A COIN ▼</text>
+  <rect x="1" y="1" width="898" height="220" rx="4" fill="url(#ra-gb-crt)"/>
+</svg>

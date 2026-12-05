@@ -1,0 +1,14 @@
+{
+  "theme": "aurora-bento",
+  "modules": [
+    "hero",
+    "profile",
+    "telemetry",
+    "snake",
+    "contrib3d",
+    "projects",
+    "tech",
+    "guestbook",
+    "footer"
+  ]
+}

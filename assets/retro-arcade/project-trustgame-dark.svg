@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 164" width="100%" role="img" aria-label="Project trustgame">
+  <defs>
+    <style>
+      .sans { font-family: 'JetBrains Mono', 'SF Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, 'PingFang SC', 'Microsoft YaHei', monospace; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+    </style>
+    <linearGradient id="pc-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00F5D4"/>
+      <stop offset="100%" stop-color="#FF2A85"/>
+    </linearGradient>
+    <clipPath id="pc-clip"><rect x="1" y="1" width="438" height="162" rx="4"/></clipPath>
+    <pattern id="ra-p1-crt" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1.5" fill="#000000" fill-opacity="0.07"/></pattern>
+  </defs>
+
+  <g clip-path="url(#pc-clip)">
+    <rect x="0" y="0" width="440" height="164" fill="#1A1130"/>
+    <rect x="2" y="2" width="436" height="4" fill="#FF2A85"/>
+    
+    <rect x="300" y="38" width="122" height="22" rx="2" fill="#251845" stroke="#FF2A85" stroke-opacity="0.6" stroke-width="1"/><text x="361.0" y="53" text-anchor="middle" class="mono" font-size="9.5" font-weight="700" fill="#FF2A85">EPIC · MMO GAME</text>
+
+    <!-- Repo Name -->
+    <text x="20" y="56" class="sans" font-size="20" font-weight="800" fill="#FFF8F0">trustgame</text>
+
+    <!-- Bilingual Descriptions -->
+    <text x="20" y="84" class="sans" font-size="12.2" font-weight="500" fill="#C8BAE6">《信任的进化》多人在线 MMO 博弈游戏 · 实时对战与演化推演</text>
+    <text x="20" y="106" class="mono" font-size="10.5" fill="#8E7BB8">Multiplayer online MMO edition of The Evolution of Trust</text>
+
+    <!-- Bottom Metadata Bar -->
+    <line x1="20" y1="126" x2="420" y2="126" stroke="#52368A" stroke-opacity="0.65" stroke-width="1"/>
+    <circle cx="26" cy="144" r="4.5" fill="#41b883"/>
+    <text x="38" y="148" class="mono" font-size="11.5" font-weight="600" fill="#FFF8F0">Vue / Go</text>
+
+    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FFD700">★ 4</text>
+    <text x="342" y="148" text-anchor="end" class="mono" font-size="12" fill="#C8BAE6">⑂ 1</text>
+    <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#FF2A85">OPEN ↗</text>
+    <rect x="1" y="1" width="438" height="162" rx="4" fill="url(#ra-p1-crt)"/>
+  </g>
+  <rect x="1" y="1" width="438" height="162" rx="4" fill="none" stroke="#52368A" stroke-width="1.3"/>
+</svg>

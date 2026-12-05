@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="100%" role="img" aria-label="E9C50 Terminal Footer">
+  <defs><style>.mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }</style></defs>
+  <rect x="1" y="1" width="898" height="108" rx="10" fill="#161B22" stroke="#30363D" stroke-width="1.3"/>
+  <text x="450" y="42" text-anchor="middle" class="mono" font-size="13.5" font-weight="700" fill="#E6EDF3">"Coding makes the world a better place."</text>
+  <text x="450" y="64" text-anchor="middle" class="mono" font-size="11.5" fill="#8B949E">If you enjoy my projects, consider leaving a ★ Star or connecting via jasonfu516@outlook.com</text>
+  <!-- Tmux Status Bar -->
+  <rect x="1" y="80" width="898" height="29" rx="0" fill="#1C2128"/>
+  <line x1="1" y1="80" x2="899" y2="80" stroke="#30363D" stroke-width="1"/>
+  <rect x="1" y="80" width="96" height="29" fill="#3FB950"/>
+  <text x="49" y="99" text-anchor="middle" class="mono" font-size="11" font-weight="800" fill="#0D1117">[0] E9C50</text>
+  <text x="114" y="99" class="mono" font-size="11" fill="#8B949E">1:backend*  2:ai-agents  3:game-dev  4:devtools</text>
+  <text x="884" y="99" text-anchor="end" class="mono" font-size="11" fill="#58A6FF">SHANGHAI · UTC+8 · EOF</text>
+</svg>

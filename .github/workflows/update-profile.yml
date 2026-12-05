@@ -1,0 +1,66 @@
+name: Update Profile SVGs & Telemetry
+
+on:
+  schedule:
+    # Runs daily at 00:30 UTC (08:30 Shanghai UTC+8)
+    - cron: "30 0 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-profile
+  cancel-in-progress: false
+
+jobs:
+  update-svgs:
+    name: Refresh Live Telemetry & Theme SVGs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Generate live dark & light SVGs for all 4 themes
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/generate_profile.py --login "${{ github.repository_owner }}"
+
+      - name: Commit updated assets & cache
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/ themes/ data/profile_cache.json data/avatar.jpg README.md
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(profile): sync live GitHub telemetry & SVGs"
+            git push
+          else
+            echo "No telemetry changes to commit."
+          fi
+
+  generate-platane-snake:
+    name: Optional Official Platane/snk Output Branch
+    runs-on: ubuntu-latest
+    steps:
+      - name: Generate Platane/snk SVGs (dark & light)
+        uses: Platane/snk/svg-only@v3
+        with:
+          github_user_name: ${{ github.repository_owner }}
+          outputs: |
+            dist/github-contribution-grid-snake-dark.svg?color_snake=#22d3ee&color_dots=#111827,#164e63,#0e7490,#06b6d4,#22d3ee
+            dist/github-contribution-grid-snake-light.svg?color_snake=#0891b2&color_dots=#e2e8f0,#cffafe,#67e8f9,#06b6d4,#0e7490
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Push snake SVGs to output branch
+        uses: crazy-max/ghaction-github-pages@v4
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

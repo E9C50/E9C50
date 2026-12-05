@@ -1,0 +1,70 @@
+name: Interactive Cyber Guestbook
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: cyber-guestbook
+  cancel-in-progress: false
+
+jobs:
+  sign-guestbook:
+    name: Record Visitor Check-In / Coin Drop
+    if: >-
+      contains(github.event.issue.labels.*.name, 'guestbook') ||
+      contains(github.event.issue.labels.*.name, 'checkin') ||
+      contains(github.event.issue.title, '赛博签到') ||
+      contains(github.event.issue.title, '投币')
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Record visitor entry safely
+        env:
+          ISSUE_AUTHOR: ${{ github.event.issue.user.login }}
+          ISSUE_TITLE: ${{ github.event.issue.title }}
+          ISSUE_BODY: ${{ github.event.issue.body }}
+          ISSUE_LABELS: ${{ join(github.event.issue.labels.*.name, ',') }}
+        run: |
+          python3 scripts/update_guestbook.py
+          python3 scripts/generate_profile.py --offline
+
+      - name: Commit updated guestbook wall
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/guestbook.json assets/
+          if ! git diff --cached --quiet; then
+            git commit -m "feat(guestbook): new check-in from @${{ github.event.issue.user.login }}"
+            git push
+          fi
+
+      - name: Thank visitor & close issue
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const author = context.payload.issue.user.login;
+            await github.rest.issues.createComment({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              body: `⚡ 感谢 @${author} 的签到/投币！你的足迹已自动同步到主页的赛博签到墙啦 ✨\n\nThanks @${author} for stopping by! Your entry is now live on the profile guestbook.`
+            });
+            await github.rest.issues.update({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              issue_number: context.issue.number,
+              state: 'closed',
+              state_reason: 'completed'
+            });

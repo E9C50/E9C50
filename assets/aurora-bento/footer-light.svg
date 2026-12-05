@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 110" width="100%" role="img" aria-label="E9C50 Footer">
+  <defs>
+    <style>
+      .sans { font-family: 'SF Pro Display', -apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+      .mono { font-family: 'JetBrains Mono', 'SF Mono', 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+      @keyframes waveSlide { 0% { transform: translateX(0px); } 50% { transform: translateX(-45px); } 100% { transform: translateX(0px); } }
+      .wave1 { animation: waveSlide 9s ease-in-out infinite; }
+      .wave2 { animation: waveSlide 13s ease-in-out infinite reverse; }
+    </style>
+    <linearGradient id="ft-grad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0891B2" stop-opacity="0.32"/>
+      <stop offset="50%" stop-color="#7C3AED" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#059669" stop-opacity="0.28"/>
+    </linearGradient>
+    <clipPath id="ft-clip"><rect x="1" y="1" width="898" height="108" rx="18"/></clipPath>
+    
+  </defs>
+
+  <g clip-path="url(#ft-clip)">
+    <rect x="0" y="0" width="900" height="110" fill="#FFFFFF"/>
+    
+    <path class="wave1" d="M -60 72 Q 120 46 300 72 T 660 72 T 1020 72 L 1020 120 L -60 120 Z" fill="url(#ft-grad)"/>
+    <path class="wave2" d="M -60 82 Q 160 62 340 82 T 700 82 T 1020 82 L 1020 120 L -60 120 Z" fill="#0891B2" fill-opacity="0.14"/>
+
+    <text x="450" y="42" text-anchor="middle" class="sans" font-size="15" font-weight="700" fill="#0F172A">Coding makes the world a better place ✨</text>
+    <text x="450" y="66" text-anchor="middle" class="mono" font-size="11.5" fill="#475569">MADE WITH PASSION IN SHANGHAI · STAR MY REPOS IF THEY INSPIRE YOU · jasonfu516@outlook.com</text>
+    
+  </g>
+  <rect x="1" y="1" width="898" height="108" rx="18" fill="none" stroke="#CBD5E1" stroke-width="1.3"/>
+</svg>
