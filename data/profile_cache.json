@@ -1086,9 +1086,9 @@
     "totalPullRequestContributions": 8,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 8,
-    "restrictedContributionsCount": 359,
+    "restrictedContributionsCount": 351,
     "contributionCalendar": {
-      "totalContributions": 379,
+      "totalContributions": 371,
       "weeks": [
         {
           "contributionDays": [
@@ -3122,8 +3122,13 @@
           "contributionDays": [
             {
               "date": "2026-12-06",
-              "contributionCount": 0,
+              "contributionCount": 16,
               "weekday": 0
+            },
+            {
+              "date": "2026-12-07",
+              "contributionCount": 1,
+              "weekday": 1
             }
           ]
         }
