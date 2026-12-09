@@ -21,9 +21,9 @@
         "url": "https://github.com/E9C50/KTV",
         "homepageUrl": "",
         "isFork": false,
-        "stargazerCount": 155,
+        "stargazerCount": 156,
         "forkCount": 58,
-        "updatedAt": "2026-11-30T15:52:03Z",
+        "updatedAt": "2026-12-08T12:54:19Z",
         "primaryLanguage": {
           "name": "C#",
           "color": "#7355dd"
@@ -1086,9 +1086,9 @@
     "totalPullRequestContributions": 8,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 8,
-    "restrictedContributionsCount": 368,
+    "restrictedContributionsCount": 400,
     "contributionCalendar": {
-      "totalContributions": 388,
+      "totalContributions": 420,
       "weeks": [
         {
           "contributionDays": [
@@ -3132,8 +3132,13 @@
             },
             {
               "date": "2026-12-08",
-              "contributionCount": 8,
+              "contributionCount": 37,
               "weekday": 2
+            },
+            {
+              "date": "2026-12-09",
+              "contributionCount": 3,
+              "weekday": 3
             }
           ]
         }

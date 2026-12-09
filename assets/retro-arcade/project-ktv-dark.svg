@@ -30,7 +30,7 @@
     <circle cx="26" cy="144" r="4.5" fill="#7355dd"/>
     <text x="38" y="148" class="mono" font-size="11.5" font-weight="600" fill="#FFF8F0">C# / Java</text>
 
-    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FFD700">★ 155</text>
+    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FFD700">★ 156</text>
     <text x="342" y="148" text-anchor="end" class="mono" font-size="12" fill="#C8BAE6">⑂ 58</text>
     <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#00F5D4">OPEN ↗</text>
     <rect x="1" y="1" width="438" height="162" rx="4" fill="url(#ra-p0-crt)"/>
