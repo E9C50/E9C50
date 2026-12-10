@@ -13,7 +13,7 @@
     "totalCount": 13
   },
   "allRepos": {
-    "totalCount": 28,
+    "totalCount": 29,
     "nodes": [
       {
         "name": "KTV",
@@ -1078,6 +1078,66 @@
             }
           ]
         }
+      },
+      {
+        "name": "larp",
+        "description": "larp (CNF Build) - GPL-3.0-or-later Xbox Series to Windows D3D12 compatibility layer source (commit 1c2a608). No game files, code, or assets.",
+        "url": "https://github.com/E9C50/larp",
+        "homepageUrl": null,
+        "isFork": true,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-12-10T09:01:15Z",
+        "primaryLanguage": {
+          "name": "HLSL",
+          "color": "#aace60"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 45558548,
+              "node": {
+                "name": "HLSL",
+                "color": "#aace60"
+              }
+            },
+            {
+              "size": 12468079,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            },
+            {
+              "size": 541301,
+              "node": {
+                "name": "C++",
+                "color": "#f34b7d"
+              }
+            },
+            {
+              "size": 143088,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            },
+            {
+              "size": 37643,
+              "node": {
+                "name": "C",
+                "color": "#555555"
+              }
+            },
+            {
+              "size": 1234,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            }
+          ]
+        }
       }
     ]
   },
@@ -1085,10 +1145,10 @@
     "totalCommitContributions": 3,
     "totalPullRequestContributions": 8,
     "totalIssueContributions": 1,
-    "totalRepositoryContributions": 8,
-    "restrictedContributionsCount": 400,
+    "totalRepositoryContributions": 9,
+    "restrictedContributionsCount": 450,
     "contributionCalendar": {
-      "totalContributions": 420,
+      "totalContributions": 471,
       "weeks": [
         {
           "contributionDays": [
@@ -3137,8 +3197,13 @@
             },
             {
               "date": "2026-12-09",
-              "contributionCount": 3,
+              "contributionCount": 42,
               "weekday": 3
+            },
+            {
+              "date": "2026-12-10",
+              "contributionCount": 12,
+              "weekday": 4
             }
           ]
         }
