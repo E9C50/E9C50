@@ -53,7 +53,7 @@
     <rect x="0" y="0" width="900" height="32" fill="#FFFFFF"/>
     <line x1="0" y1="32" x2="900" y2="32" stroke="#D90467" stroke-width="2"/>
     <text x="24" y="21" class="mono" font-size="12" font-weight="700" fill="#008B74">1UP  E9C50</text>
-    <text x="450" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#C47D00">HI-SCORE  00177★  ·  MAX COMBO 62D</text>
+    <text x="450" y="21" text-anchor="middle" class="mono" font-size="12" font-weight="700" fill="#C47D00">HI-SCORE  00178★  ·  MAX COMBO 62D</text>
     <text x="876" y="21" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#D90467">CREDIT 99</text>
 
     <!-- Pixel Block Emblem + Title -->

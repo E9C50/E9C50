@@ -13,7 +13,7 @@
     "totalCount": 13
   },
   "allRepos": {
-    "totalCount": 29,
+    "totalCount": 30,
     "nodes": [
       {
         "name": "KTV",
@@ -1138,17 +1138,77 @@
             }
           ]
         }
+      },
+      {
+        "name": "observer",
+        "description": "A high-performance cross-platform Screeps desktop client with a unified world/room WebGL viewport (up to 9 live detailed rooms at 60 FPS)",
+        "url": "https://github.com/E9C50/observer",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2026-12-12T11:46:56Z",
+        "primaryLanguage": {
+          "name": "JavaScript",
+          "color": "#f1e05a"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 420988,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 405398,
+              "node": {
+                "name": "Svelte",
+                "color": "#ff3e00"
+              }
+            },
+            {
+              "size": 205462,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 8603,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            },
+            {
+              "size": 6174,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 362,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
       }
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 3,
+    "totalCommitContributions": 5,
     "totalPullRequestContributions": 5,
     "totalIssueContributions": 1,
-    "totalRepositoryContributions": 9,
-    "restrictedContributionsCount": 455,
+    "totalRepositoryContributions": 10,
+    "restrictedContributionsCount": 459,
     "contributionCalendar": {
-      "totalContributions": 473,
+      "totalContributions": 480,
       "weeks": [
         {
           "contributionDays": [
@@ -3207,8 +3267,13 @@
             },
             {
               "date": "2026-12-11",
-              "contributionCount": 0,
+              "contributionCount": 2,
               "weekday": 5
+            },
+            {
+              "date": "2026-12-12",
+              "contributionCount": 5,
+              "weekday": 6
             }
           ]
         }
