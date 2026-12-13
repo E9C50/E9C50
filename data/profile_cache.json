@@ -1147,29 +1147,29 @@
         "isFork": false,
         "stargazerCount": 1,
         "forkCount": 0,
-        "updatedAt": "2026-12-12T11:46:56Z",
+        "updatedAt": "2026-12-12T15:25:31Z",
         "primaryLanguage": {
-          "name": "JavaScript",
-          "color": "#f1e05a"
+          "name": "Svelte",
+          "color": "#ff3e00"
         },
         "languages": {
           "edges": [
             {
-              "size": 420988,
-              "node": {
-                "name": "JavaScript",
-                "color": "#f1e05a"
-              }
-            },
-            {
-              "size": 405398,
+              "size": 561496,
               "node": {
                 "name": "Svelte",
                 "color": "#ff3e00"
               }
             },
             {
-              "size": 205462,
+              "size": 421365,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 268802,
               "node": {
                 "name": "TypeScript",
                 "color": "#3178c6"
@@ -1202,53 +1202,14 @@
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 5,
+    "totalCommitContributions": 7,
     "totalPullRequestContributions": 5,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 10,
     "restrictedContributionsCount": 459,
     "contributionCalendar": {
-      "totalContributions": 480,
+      "totalContributions": 482,
       "weeks": [
-        {
-          "contributionDays": [
-            {
-              "date": "2025-12-07",
-              "contributionCount": 4,
-              "weekday": 0
-            },
-            {
-              "date": "2025-12-08",
-              "contributionCount": 4,
-              "weekday": 1
-            },
-            {
-              "date": "2025-12-09",
-              "contributionCount": 3,
-              "weekday": 2
-            },
-            {
-              "date": "2025-12-10",
-              "contributionCount": 4,
-              "weekday": 3
-            },
-            {
-              "date": "2025-12-11",
-              "contributionCount": 4,
-              "weekday": 4
-            },
-            {
-              "date": "2025-12-12",
-              "contributionCount": 1,
-              "weekday": 5
-            },
-            {
-              "date": "2025-12-13",
-              "contributionCount": 3,
-              "weekday": 6
-            }
-          ]
-        },
         {
           "contributionDays": [
             {
@@ -3274,6 +3235,15 @@
               "date": "2026-12-12",
               "contributionCount": 5,
               "weekday": 6
+            }
+          ]
+        },
+        {
+          "contributionDays": [
+            {
+              "date": "2026-12-13",
+              "contributionCount": 2,
+              "weekday": 0
             }
           ]
         }
