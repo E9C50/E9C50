@@ -3,7 +3,6 @@
   "name": "E9C50",
   "bio": "Coding make the world better place!",
   "location": "China Shanghai",
-  "email": "jasonfu516@outlook.com",
   "avatarUrl": "https://avatars.githubusercontent.com/u/25317432?s=240&u=357af8d821e30fd00eb666c5f9055a0613e942e9&v=4",
   "createdAt": "2017-01-24T07:35:13Z",
   "followers": {
@@ -12,8 +11,265 @@
   "following": {
     "totalCount": 13
   },
+  "pinnedItems": {
+    "nodes": [
+      {
+        "name": "KTV",
+        "nameWithOwner": "E9C50/KTV",
+        "description": "KTV系统，C#前后台，Android客户端。播放器使用迅雷开源APlayer播放引擎。",
+        "url": "https://github.com/E9C50/KTV",
+        "homepageUrl": "",
+        "isFork": false,
+        "isPrivate": false,
+        "stargazerCount": 156,
+        "forkCount": 58,
+        "updatedAt": "2026-12-08T12:54:19Z",
+        "primaryLanguage": {
+          "name": "C#",
+          "color": "#7355dd"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 272205,
+              "node": {
+                "name": "C#",
+                "color": "#7355dd"
+              }
+            },
+            {
+              "size": 152018,
+              "node": {
+                "name": "Java",
+                "color": "#b07219"
+              }
+            },
+            {
+              "size": 280,
+              "node": {
+                "name": "Batchfile",
+                "color": "#C1F12E"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "observer",
+        "nameWithOwner": "E9C50/observer",
+        "description": "A high-performance cross-platform Screeps desktop client with a unified world/room WebGL viewport (up to 9 live detailed rooms at 60 FPS)",
+        "url": "https://github.com/E9C50/observer",
+        "homepageUrl": null,
+        "isFork": false,
+        "isPrivate": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2026-12-12T15:25:31Z",
+        "primaryLanguage": {
+          "name": "Svelte",
+          "color": "#ff3e00"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 949423,
+              "node": {
+                "name": "Svelte",
+                "color": "#ff3e00"
+              }
+            },
+            {
+              "size": 652101,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 428345,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
+              }
+            },
+            {
+              "size": 12394,
+              "node": {
+                "name": "Rust",
+                "color": "#dea584"
+              }
+            },
+            {
+              "size": 6174,
+              "node": {
+                "name": "CSS",
+                "color": "#663399"
+              }
+            },
+            {
+              "size": 362,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "kindle-inkos",
+        "nameWithOwner": "E9C50/kindle-inkos",
+        "description": "Lightweight custom userland firmware for Kindle Paperwhite 3 (KPW3): Wi-Fi dashboard, SSH server monitor, DeepSeek/Codex/Antigravity quotas, custom dithered e-ink clock covers & WeRead KOReader bridge",
+        "url": "https://github.com/E9C50/kindle-inkos",
+        "homepageUrl": null,
+        "isFork": false,
+        "isPrivate": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-12-22T13:42:24Z",
+        "primaryLanguage": {
+          "name": "Go",
+          "color": "#00ADD8"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 232784,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            },
+            {
+              "size": 22218,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            },
+            {
+              "size": 3484,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            },
+            {
+              "size": 2453,
+              "node": {
+                "name": "PowerShell",
+                "color": "#012456"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "vid",
+        "nameWithOwner": "E9C50/vid",
+        "description": "是否厌倦了Docker中没有vim？是否厌倦了修改配置文件要手动复制出来改完再复制回去？这个小工具将帮你全自动处理！",
+        "url": "https://github.com/E9C50/vid",
+        "homepageUrl": null,
+        "isFork": false,
+        "isPrivate": false,
+        "stargazerCount": 2,
+        "forkCount": 1,
+        "updatedAt": "2025-10-08T21:38:42Z",
+        "primaryLanguage": {
+          "name": "Go",
+          "color": "#00ADD8"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 3031,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "trustgame",
+        "nameWithOwner": "E9C50/trustgame",
+        "description": "《信任的进化》多人在线MMO版",
+        "url": "https://github.com/E9C50/trustgame",
+        "homepageUrl": "http://ddns.fxcodeo.com:20002/",
+        "isFork": false,
+        "isPrivate": false,
+        "stargazerCount": 4,
+        "forkCount": 1,
+        "updatedAt": "2026-09-14T21:46:46Z",
+        "primaryLanguage": {
+          "name": "Vue",
+          "color": "#41b883"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 127714,
+              "node": {
+                "name": "Vue",
+                "color": "#41b883"
+              }
+            },
+            {
+              "size": 44222,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            },
+            {
+              "size": 6001,
+              "node": {
+                "name": "TypeScript",
+                "color": "#3178c6"
+              }
+            },
+            {
+              "size": 366,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            }
+          ]
+        }
+      },
+      {
+        "name": "MyBitcoinProject",
+        "nameWithOwner": "E9C50/MyBitcoinProject",
+        "description": "一系列关于Bitcoin的小脚本（试图破解钱包秘钥[doge]）",
+        "url": "https://github.com/E9C50/MyBitcoinProject",
+        "homepageUrl": "",
+        "isFork": false,
+        "isPrivate": false,
+        "stargazerCount": 1,
+        "forkCount": 1,
+        "updatedAt": "2025-08-21T11:09:41Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 56881,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            }
+          ]
+        }
+      }
+    ]
+  },
   "allRepos": {
-    "totalCount": 29,
+    "totalCount": 30,
     "nodes": [
       {
         "name": "KTV",
@@ -1095,24 +1351,24 @@
         "languages": {
           "edges": [
             {
-              "size": 870322,
+              "size": 949423,
               "node": {
                 "name": "Svelte",
                 "color": "#ff3e00"
               }
             },
             {
-              "size": 428232,
-              "node": {
-                "name": "JavaScript",
-                "color": "#f1e05a"
-              }
-            },
-            {
-              "size": 413829,
+              "size": 652101,
               "node": {
                 "name": "TypeScript",
                 "color": "#3178c6"
+              }
+            },
+            {
+              "size": 428345,
+              "node": {
+                "name": "JavaScript",
+                "color": "#f1e05a"
               }
             },
             {
@@ -1138,17 +1394,63 @@
             }
           ]
         }
+      },
+      {
+        "name": "kindle-inkos",
+        "description": "Lightweight custom userland firmware for Kindle Paperwhite 3 (KPW3): Wi-Fi dashboard, SSH server monitor, DeepSeek/Codex/Antigravity quotas, custom dithered e-ink clock covers & WeRead KOReader bridge",
+        "url": "https://github.com/E9C50/kindle-inkos",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 0,
+        "forkCount": 0,
+        "updatedAt": "2026-12-22T13:42:24Z",
+        "primaryLanguage": {
+          "name": "Go",
+          "color": "#00ADD8"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 232784,
+              "node": {
+                "name": "Go",
+                "color": "#00ADD8"
+              }
+            },
+            {
+              "size": 22218,
+              "node": {
+                "name": "HTML",
+                "color": "#e34c26"
+              }
+            },
+            {
+              "size": 3484,
+              "node": {
+                "name": "Shell",
+                "color": "#89e051"
+              }
+            },
+            {
+              "size": 2453,
+              "node": {
+                "name": "PowerShell",
+                "color": "#012456"
+              }
+            }
+          ]
+        }
       }
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 17,
+    "totalCommitContributions": 23,
     "totalPullRequestContributions": 5,
     "totalIssueContributions": 1,
-    "totalRepositoryContributions": 9,
+    "totalRepositoryContributions": 10,
     "restrictedContributionsCount": 581,
     "contributionCalendar": {
-      "totalContributions": 613,
+      "totalContributions": 620,
       "weeks": [
         {
           "contributionDays": [
@@ -1476,12 +1778,12 @@
             },
             {
               "date": "2026-02-17",
-              "contributionCount": 4,
+              "contributionCount": 3,
               "weekday": 2
             },
             {
               "date": "2026-02-18",
-              "contributionCount": 8,
+              "contributionCount": 9,
               "weekday": 3
             },
             {
@@ -3090,12 +3392,12 @@
             },
             {
               "date": "2026-12-04",
-              "contributionCount": 14,
+              "contributionCount": 13,
               "weekday": 5
             },
             {
               "date": "2026-12-05",
-              "contributionCount": 23,
+              "contributionCount": 24,
               "weekday": 6
             }
           ]
@@ -3192,7 +3494,7 @@
             },
             {
               "date": "2026-12-22",
-              "contributionCount": 2,
+              "contributionCount": 9,
               "weekday": 2
             }
           ]

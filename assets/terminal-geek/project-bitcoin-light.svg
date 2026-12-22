@@ -32,7 +32,7 @@
 
     <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#9A6700">★ 1</text>
     <text x="342" y="148" text-anchor="end" class="mono" font-size="12" fill="#57606A">⑂ 1</text>
-    <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#0969DA">OPEN ↗</text>
+    <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#BF3989">OPEN ↗</text>
     
   </g>
   <rect x="1" y="1" width="438" height="162" rx="8" fill="none" stroke="#D0D7DE" stroke-width="1.3"/>

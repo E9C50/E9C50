@@ -62,15 +62,22 @@
   <img alt="KTV — Full-stack KTV suite with C# backend & Android client" src="../../assets/aurora-bento/project-ktv-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/E9C50/trustgame">
+<a href="https://github.com/E9C50/observer">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-trustgame-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-trustgame-light.svg">
-  <img alt="trustgame — Multiplayer online MMO edition of The Evolution of Trust" src="../../assets/aurora-bento/project-trustgame-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-observer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-observer-light.svg">
+  <img alt="observer — Cross-platform Screeps desktop client · 60 FPS WebGL view" src="../../assets/aurora-bento/project-observer-dark.svg" width="49%">
 </picture>
 </a>
 </p>
 <p align="center">
+<a href="https://github.com/E9C50/kindle-inkos">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-kindle-inkos-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-kindle-inkos-light.svg">
+  <img alt="kindle-inkos — Lightweight KPW3 firmware: SSH/AI monitor, clocks & WeRead" src="../../assets/aurora-bento/project-kindle-inkos-dark.svg" width="49%">
+</picture>
+</a>
 <a href="https://github.com/E9C50/vid">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-vid-dark.svg">
@@ -78,27 +85,20 @@
   <img alt="vid — Zero-friction CLI for editing files inside vim-less Docker containers" src="../../assets/aurora-bento/project-vid-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/E9C50/DouZero">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-douzero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-douzero-light.svg">
-  <img alt="DouZero — Deep RL DouDizhu AI adapted for live card-game play" src="../../assets/aurora-bento/project-douzero-dark.svg" width="49%">
-</picture>
-</a>
 </p>
 <p align="center">
+<a href="https://github.com/E9C50/trustgame">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-trustgame-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-trustgame-light.svg">
+  <img alt="trustgame — Multiplayer online MMO edition of The Evolution of Trust" src="../../assets/aurora-bento/project-trustgame-dark.svg" width="49%">
+</picture>
+</a>
 <a href="https://github.com/E9C50/MyBitcoinProject">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-bitcoin-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-bitcoin-light.svg">
   <img alt="MyBitcoinProject — Bitcoin key derivation, address balance & brute-force lab scripts" src="../../assets/aurora-bento/project-bitcoin-dark.svg" width="49%">
-</picture>
-</a>
-<a href="https://github.com/E9C50/ScrastarDoc">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/aurora-bento/project-scrastar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/aurora-bento/project-scrastar-light.svg">
-  <img alt="ScrastarDoc — Official API docs for Scrastar, a code-driven space strategy game" src="../../assets/aurora-bento/project-scrastar-dark.svg" width="49%">
 </picture>
 </a>
 </p>

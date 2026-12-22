@@ -471,7 +471,7 @@ def render_project_card(theme_id: str, mode: str, proj: dict[str, Any], idx: int
             f'<rect x="1" y="1" width="{w-2}" height="28" rx="{r}" fill="{p["surface"]}"/>'
             f'<rect x="1" y="16" width="{w-2}" height="13" fill="{p["surface"]}"/>'
             f'<line x1="1" y1="29" x2="{w-1}" y2="29" stroke="{p["border"]}" stroke-width="1"/>'
-            f'<text x="16" y="19" class="mono" font-size="11" fill="{p["accent1"]}">$ gh repo view E9C50/{esc(proj["repo"])}</text>'
+            f'<text x="16" y="19" class="mono" font-size="11" fill="{p["accent1"]}">$ gh repo view {esc(proj.get("owner_repo") or "E9C50/" + proj["repo"])}</text>'
         )
 
     title_y = 58 if theme_id == "terminal-geek" else 56

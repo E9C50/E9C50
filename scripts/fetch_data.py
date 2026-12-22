@@ -12,12 +12,13 @@ import base64
 import datetime as dt
 import json
 import os
+import re
 import subprocess
 import urllib.request
 from pathlib import Path
 from typing import Any
 
-from theme_config import FEATURED_PROJECTS, LANG_COLORS
+from theme_config import EXTRA_PROJECT_METADATA, FEATURED_PROJECTS, LANG_COLORS
 
 ROOT = Path(__file__).resolve().parent.parent
 CACHE_PATH = ROOT / "data" / "profile_cache.json"
@@ -36,7 +37,27 @@ query($login: String!) {
     createdAt
     followers { totalCount }
     following { totalCount }
-    allRepos: repositories(first: 100, ownerAffiliations: OWNER) {
+    pinnedItems(first: 6, types: REPOSITORY) {
+      nodes {
+        ... on Repository {
+          name
+          nameWithOwner
+          description
+          url
+          homepageUrl
+          isFork
+          isPrivate
+          stargazerCount
+          forkCount
+          updatedAt
+          primaryLanguage { name color }
+          languages(first: 8, orderBy: {field: SIZE, direction: DESC}) {
+            edges { size node { name color } }
+          }
+        }
+      }
+    }
+    allRepos: repositories(first: 100, ownerAffiliations: OWNER, privacy: PUBLIC) {
       totalCount
       nodes {
         name
@@ -74,37 +95,64 @@ query($login: String!) {
 }
 """
 
+GRAPHQL_QUERY_NO_EMAIL = GRAPHQL_QUERY.replace("    email\n", "", 1)
+
+
+def _is_email_scope_error(errors: Any) -> bool:
+    if not isinstance(errors, list) or not errors:
+        return False
+    return all(
+        isinstance(err, dict)
+        and err.get("type") == "INSUFFICIENT_SCOPES"
+        and "email" in str(err.get("message", "")).lower()
+        for err in errors
+    )
+
 
 def _fetch_via_http(login: str, token: str) -> dict[str, Any]:
-    payload = json.dumps({"query": GRAPHQL_QUERY, "variables": {"login": login}}).encode("utf-8")
-    req = urllib.request.Request(
-        "https://api.github.com/graphql",
-        data=payload,
-        headers={
-            "Authorization": f"Bearer {token}",
-            "Content-Type": "application/json",
-            "User-Agent": "E9C50-Profile-Generator",
-        },
-        method="POST",
-    )
-    with urllib.request.urlopen(req, timeout=20) as resp:
-        body = json.loads(resp.read().decode("utf-8"))
-    if "errors" in body:
-        raise RuntimeError(f"GraphQL error: {body['errors']}")
-    return body["data"]["user"]
+    for query in (GRAPHQL_QUERY, GRAPHQL_QUERY_NO_EMAIL):
+        payload = json.dumps({"query": query, "variables": {"login": login}}).encode("utf-8")
+        req = urllib.request.Request(
+            "https://api.github.com/graphql",
+            data=payload,
+            headers={
+                "Authorization": f"Bearer {token}",
+                "Content-Type": "application/json",
+                "User-Agent": "E9C50-Profile-Generator",
+            },
+            method="POST",
+        )
+        with urllib.request.urlopen(req, timeout=20) as resp:
+            body = json.loads(resp.read().decode("utf-8"))
+        if "errors" in body:
+            if query == GRAPHQL_QUERY and _is_email_scope_error(body["errors"]):
+                continue
+            raise RuntimeError(f"GraphQL error: {body['errors']}")
+        return body["data"]["user"]
+    raise RuntimeError("GraphQL HTTP fetch failed unexpectedly.")
 
 
 def _fetch_via_gh(login: str) -> dict[str, Any]:
-    proc = subprocess.run(
-        ["gh", "api", "graphql", "-f", f"login={login}", "-f", f"query={GRAPHQL_QUERY}"],
-        capture_output=True,
-        text=True,
-        check=True,
-    )
-    body = json.loads(proc.stdout)
-    if "errors" in body:
-        raise RuntimeError(f"GraphQL error: {body['errors']}")
-    return body["data"]["user"]
+    gh_bin = os.environ.get("GH_BIN", "gh")
+    for query in (GRAPHQL_QUERY, GRAPHQL_QUERY_NO_EMAIL):
+        payload = json.dumps({"query": query, "variables": {"login": login}})
+        proc = subprocess.run(
+            [gh_bin, "api", "graphql", "--input", "-"],
+            input=payload,
+            capture_output=True,
+            text=True,
+            encoding="utf-8",
+            check=False,
+        )
+        body = json.loads(proc.stdout) if proc.stdout.strip() else {}
+        if "errors" in body:
+            if query == GRAPHQL_QUERY and _is_email_scope_error(body["errors"]):
+                continue
+            raise RuntimeError(f"GraphQL error: {body['errors']}")
+        if proc.returncode != 0:
+            raise RuntimeError(proc.stderr.strip() or f"gh exited with code {proc.returncode}")
+        return body["data"]["user"]
+    raise RuntimeError("gh CLI GraphQL fetch failed unexpectedly.")
 
 
 def fetch_raw_profile(login: str = "E9C50", offline: bool = False) -> dict[str, Any]:
@@ -278,19 +326,87 @@ def build_profile_context(login: str = "E9C50", offline: bool = False) -> dict[s
                 m_name = ["", "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"][m_num]
                 month_labels.append((w_idx, m_name))
 
-    # Enrich featured projects with live repo data
+    # Build featured projects matching GitHub pinnedItems order (with curated metadata overrides)
+    curated_by_name = {
+        item["repo"].lower(): item for item in (*FEATURED_PROJECTS, *EXTRA_PROJECT_METADATA)
+    }
+    pinned_nodes = [
+        node
+        for node in raw.get("pinnedItems", {}).get("nodes", [])
+        if isinstance(node, dict) and node.get("name") and not node.get("isPrivate")
+    ]
     featured = []
-    for item in FEATURED_PROJECTS:
-        live = repo_by_name.get(item["repo"].lower(), {})
-        featured.append(
-            {
-                **item,
-                "url": live.get("url") or f"https://github.com/{login}/{item['repo']}",
-                "stars": int(live.get("stargazerCount", 0)),
-                "forks": int(live.get("forkCount", 0)),
-                "updated": (live.get("updatedAt") or "")[:10],
-            }
-        )
+    if pinned_nodes:
+        seen_keys: set[str] = set()
+        for node in pinned_nodes:
+            repo_name = node["name"]
+            live = {**repo_by_name.get(repo_name.lower(), {}), **node}
+            owner_repo = live.get("nameWithOwner") or f"{login}/{repo_name}"
+            curated = curated_by_name.get(repo_name.lower())
+            if curated:
+                key = curated["key"]
+                entry = {
+                    **curated,
+                    "repo": repo_name,
+                    "owner_repo": owner_repo,
+                    "url": live.get("url") or f"https://github.com/{owner_repo}",
+                    "stars": int(live.get("stargazerCount", 0)),
+                    "forks": int(live.get("forkCount", 0)),
+                    "updated": (live.get("updatedAt") or "")[:10],
+                }
+            else:
+                base_key = re.sub(r"[^a-z0-9]+", "-", repo_name.lower()).strip("-") or "repo"
+                key = base_key
+                suffix = 2
+                while key in seen_keys:
+                    key = f"{base_key}-{suffix}"
+                    suffix += 1
+                primary = live.get("primaryLanguage") or {}
+                primary_name = primary.get("name") or "Code"
+                lang_color = LANG_COLORS.get(primary_name) or primary.get("color") or "#94A3B8"
+                stars = int(live.get("stargazerCount", 0))
+                rarity = "LEGENDARY" if stars >= 50 else ("EPIC" if stars >= 5 else "RARE")
+                desc = (live.get("description") or "").strip()
+                if desc and re.search(r"[\u4e00-\u9fff]", desc):
+                    summary_zh = desc
+                    summary_en = f"{repo_name} · Open-source {primary_name} repository"
+                elif desc:
+                    summary_zh = desc
+                    summary_en = f"{primary_name} · github.com/{owner_repo}"
+                else:
+                    summary_zh = f"{repo_name} · 开源项目"
+                    summary_en = f"Open-source {primary_name} project on GitHub"
+                tag = f"{primary_name.upper()} REPO" if len(primary_name) <= 10 else "OPEN SOURCE"
+                entry = {
+                    "repo": repo_name,
+                    "owner_repo": owner_repo,
+                    "key": key,
+                    "tag": tag,
+                    "rarity": rarity,
+                    "lang": primary_name,
+                    "lang_color": lang_color,
+                    "summary_zh": summary_zh,
+                    "summary_en": summary_en,
+                    "url": live.get("url") or f"https://github.com/{owner_repo}",
+                    "stars": stars,
+                    "forks": int(live.get("forkCount", 0)),
+                    "updated": (live.get("updatedAt") or "")[:10],
+                }
+            seen_keys.add(entry["key"])
+            featured.append(entry)
+    else:
+        for item in FEATURED_PROJECTS:
+            live = repo_by_name.get(item["repo"].lower(), {})
+            featured.append(
+                {
+                    **item,
+                    "owner_repo": f"{login}/{item['repo']}",
+                    "url": live.get("url") or f"https://github.com/{login}/{item['repo']}",
+                    "stars": int(live.get("stargazerCount", 0)),
+                    "forks": int(live.get("forkCount", 0)),
+                    "updated": (live.get("updatedAt") or "")[:10],
+                }
+            )
 
     return {
         "login": raw["login"],

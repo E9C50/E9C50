@@ -62,15 +62,22 @@
   <img alt="KTV — Full-stack KTV suite with C# backend & Android client" src="../../assets/terminal-geek/project-ktv-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/E9C50/trustgame">
+<a href="https://github.com/E9C50/observer">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-trustgame-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-trustgame-light.svg">
-  <img alt="trustgame — Multiplayer online MMO edition of The Evolution of Trust" src="../../assets/terminal-geek/project-trustgame-dark.svg" width="49%">
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-observer-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-observer-light.svg">
+  <img alt="observer — Cross-platform Screeps desktop client · 60 FPS WebGL view" src="../../assets/terminal-geek/project-observer-dark.svg" width="49%">
 </picture>
 </a>
 </p>
 <p align="center">
+<a href="https://github.com/E9C50/kindle-inkos">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-kindle-inkos-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-kindle-inkos-light.svg">
+  <img alt="kindle-inkos — Lightweight KPW3 firmware: SSH/AI monitor, clocks & WeRead" src="../../assets/terminal-geek/project-kindle-inkos-dark.svg" width="49%">
+</picture>
+</a>
 <a href="https://github.com/E9C50/vid">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-vid-dark.svg">
@@ -78,27 +85,20 @@
   <img alt="vid — Zero-friction CLI for editing files inside vim-less Docker containers" src="../../assets/terminal-geek/project-vid-dark.svg" width="49%">
 </picture>
 </a>
-<a href="https://github.com/E9C50/DouZero">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-douzero-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-douzero-light.svg">
-  <img alt="DouZero — Deep RL DouDizhu AI adapted for live card-game play" src="../../assets/terminal-geek/project-douzero-dark.svg" width="49%">
-</picture>
-</a>
 </p>
 <p align="center">
+<a href="https://github.com/E9C50/trustgame">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-trustgame-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-trustgame-light.svg">
+  <img alt="trustgame — Multiplayer online MMO edition of The Evolution of Trust" src="../../assets/terminal-geek/project-trustgame-dark.svg" width="49%">
+</picture>
+</a>
 <a href="https://github.com/E9C50/MyBitcoinProject">
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-bitcoin-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-bitcoin-light.svg">
   <img alt="MyBitcoinProject — Bitcoin key derivation, address balance & brute-force lab scripts" src="../../assets/terminal-geek/project-bitcoin-dark.svg" width="49%">
-</picture>
-</a>
-<a href="https://github.com/E9C50/ScrastarDoc">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="../../assets/terminal-geek/project-scrastar-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="../../assets/terminal-geek/project-scrastar-light.svg">
-  <img alt="ScrastarDoc — Official API docs for Scrastar, a code-driven space strategy game" src="../../assets/terminal-geek/project-scrastar-dark.svg" width="49%">
 </picture>
 </a>
 </p>

@@ -253,7 +253,7 @@ THEMES = {
 
 THEME_ORDER = ["aurora-bento", "terminal-geek", "cosmic-holo", "retro-arcade"]
 
-# Curated bilingual featured projects (enriched live with GraphQL stars/forks)
+# Curated bilingual featured projects (synced live with GitHub pinnedItems order & stars/forks)
 FEATURED_PROJECTS = [
     {
         "repo": "KTV",
@@ -266,14 +266,24 @@ FEATURED_PROJECTS = [
         "summary_en": "Full-stack KTV suite with C# backend & Android client",
     },
     {
-        "repo": "trustgame",
-        "key": "trustgame",
-        "tag": "MMO GAME",
+        "repo": "observer",
+        "key": "observer",
+        "tag": "SCREEPS CLIENT",
         "rarity": "EPIC",
-        "lang": "Vue / Go",
-        "lang_color": "#41b883",
-        "summary_zh": "《信任的进化》多人在线 MMO 博弈游戏 · 实时对战与演化推演",
-        "summary_en": "Multiplayer online MMO edition of The Evolution of Trust",
+        "lang": "Svelte / TS",
+        "lang_color": "#ff3e00",
+        "summary_zh": "Screeps 跨平台桌面客户端 · 5×5 多房 60 FPS 统一 WebGL 视口",
+        "summary_en": "Cross-platform Screeps desktop client · 60 FPS WebGL view",
+    },
+    {
+        "repo": "kindle-inkos",
+        "key": "kindle-inkos",
+        "tag": "E-INK FIRMWARE",
+        "rarity": "EPIC",
+        "lang": "Go",
+        "lang_color": "#00ADD8",
+        "summary_zh": "Kindle PW3 自研轻量固件 · SSH/AI监控、时钟封面与微信读书",
+        "summary_en": "Lightweight KPW3 firmware: SSH/AI monitor, clocks & WeRead",
     },
     {
         "repo": "vid",
@@ -286,14 +296,14 @@ FEATURED_PROJECTS = [
         "summary_en": "Zero-friction CLI for editing files inside vim-less Docker containers",
     },
     {
-        "repo": "DouZero",
-        "key": "douzero",
-        "tag": "RL GAME AI",
+        "repo": "trustgame",
+        "key": "trustgame",
+        "tag": "MMO GAME",
         "rarity": "EPIC",
-        "lang": "Python",
-        "lang_color": "#3572A5",
-        "summary_zh": "基于强化学习适配腾讯欢乐斗地主的实战游戏 AI 引擎",
-        "summary_en": "Deep RL DouDizhu AI adapted for live card-game play",
+        "lang": "Vue / Go",
+        "lang_color": "#41b883",
+        "summary_zh": "《信任的进化》多人在线 MMO 博弈游戏 · 实时对战与演化推演",
+        "summary_en": "Multiplayer online MMO edition of The Evolution of Trust",
     },
     {
         "repo": "MyBitcoinProject",
@@ -304,6 +314,20 @@ FEATURED_PROJECTS = [
         "lang_color": "#3572A5",
         "summary_zh": "Bitcoin 密钥派生、地址余额统计与趣味暴力破解实验脚本集",
         "summary_en": "Bitcoin key derivation, address balance & brute-force lab scripts",
+    },
+]
+
+# Extra curated metadata preserved if these repositories are pinned again in the future
+EXTRA_PROJECT_METADATA = [
+    {
+        "repo": "DouZero",
+        "key": "douzero",
+        "tag": "RL GAME AI",
+        "rarity": "EPIC",
+        "lang": "Python",
+        "lang_color": "#3572A5",
+        "summary_zh": "基于强化学习适配腾讯欢乐斗地主的实战游戏 AI 引擎",
+        "summary_en": "Deep RL DouDizhu AI adapted for live card-game play",
     },
     {
         "repo": "ScrastarDoc",
@@ -369,7 +393,9 @@ LANG_COLORS = {
     "Go": "#00ADD8",
     "Python": "#3776AB",
     "TypeScript": "#3178C6",
+    "Svelte": "#FF3E00",
     "Rust": "#DEA584",
+    "Shell": "#89E051",
     "C": "#64748B",
     "C++": "#F34B7D",
     "Lua": "#38BDF8",
