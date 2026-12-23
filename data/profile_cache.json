@@ -3,6 +3,7 @@
   "name": "E9C50",
   "bio": "Coding make the world better place!",
   "location": "China Shanghai",
+  "email": "jasonfu516@outlook.com",
   "avatarUrl": "https://avatars.githubusercontent.com/u/25317432?s=240&u=357af8d821e30fd00eb666c5f9055a0613e942e9&v=4",
   "createdAt": "2017-01-24T07:35:13Z",
   "followers": {
@@ -134,28 +135,28 @@
         "languages": {
           "edges": [
             {
-              "size": 232784,
+              "size": 440487,
               "node": {
                 "name": "Go",
                 "color": "#00ADD8"
               }
             },
             {
-              "size": 22218,
+              "size": 35387,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
               }
             },
             {
-              "size": 3484,
+              "size": 11250,
               "node": {
                 "name": "Shell",
                 "color": "#89e051"
               }
             },
             {
-              "size": 2453,
+              "size": 3000,
               "node": {
                 "name": "PowerShell",
                 "color": "#012456"
@@ -376,7 +377,7 @@
         "languages": {
           "edges": [
             {
-              "size": 137834,
+              "size": 143937,
               "node": {
                 "name": "Python",
                 "color": "#3572A5"
@@ -1411,28 +1412,28 @@
         "languages": {
           "edges": [
             {
-              "size": 232784,
+              "size": 440487,
               "node": {
                 "name": "Go",
                 "color": "#00ADD8"
               }
             },
             {
-              "size": 22218,
+              "size": 35387,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
               }
             },
             {
-              "size": 3484,
+              "size": 11250,
               "node": {
                 "name": "Shell",
                 "color": "#89e051"
               }
             },
             {
-              "size": 2453,
+              "size": 3000,
               "node": {
                 "name": "PowerShell",
                 "color": "#012456"
@@ -1444,13 +1445,13 @@
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 23,
+    "totalCommitContributions": 35,
     "totalPullRequestContributions": 5,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 10,
     "restrictedContributionsCount": 581,
     "contributionCalendar": {
-      "totalContributions": 620,
+      "totalContributions": 632,
       "weeks": [
         {
           "contributionDays": [
@@ -1778,12 +1779,12 @@
             },
             {
               "date": "2026-02-17",
-              "contributionCount": 3,
+              "contributionCount": 4,
               "weekday": 2
             },
             {
               "date": "2026-02-18",
-              "contributionCount": 9,
+              "contributionCount": 8,
               "weekday": 3
             },
             {
@@ -3392,12 +3393,12 @@
             },
             {
               "date": "2026-12-04",
-              "contributionCount": 13,
+              "contributionCount": 14,
               "weekday": 5
             },
             {
               "date": "2026-12-05",
-              "contributionCount": 24,
+              "contributionCount": 23,
               "weekday": 6
             }
           ]
@@ -3494,8 +3495,13 @@
             },
             {
               "date": "2026-12-22",
-              "contributionCount": 9,
+              "contributionCount": 20,
               "weekday": 2
+            },
+            {
+              "date": "2026-12-23",
+              "contributionCount": 1,
+              "weekday": 3
             }
           ]
         }
