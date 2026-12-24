@@ -30,7 +30,7 @@
     <circle cx="26" cy="144" r="4.5" fill="#00ADD8"/>
     <text x="38" y="148" class="mono" font-size="11.5" font-weight="600" fill="#FFF8F0">Go</text>
 
-    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FFD700">★ 0</text>
+    <text x="284" y="148" text-anchor="end" class="mono" font-size="12" font-weight="700" fill="#FFD700">★ 1</text>
     <text x="342" y="148" text-anchor="end" class="mono" font-size="12" fill="#C8BAE6">⑂ 0</text>
     <text x="420" y="148" text-anchor="end" class="mono" font-size="11.5" font-weight="700" fill="#FFD700">OPEN ↗</text>
     <rect x="1" y="1" width="438" height="162" rx="4" fill="url(#ra-p2-crt)"/>
