@@ -73,42 +73,42 @@
         "languages": {
           "edges": [
             {
-              "size": 1005582,
+              "size": 1101837,
               "node": {
                 "name": "Svelte",
                 "color": "#ff3e00"
               }
             },
             {
-              "size": 689251,
+              "size": 713263,
               "node": {
                 "name": "TypeScript",
                 "color": "#3178c6"
               }
             },
             {
-              "size": 428345,
+              "size": 433754,
               "node": {
                 "name": "JavaScript",
                 "color": "#f1e05a"
               }
             },
             {
-              "size": 12394,
+              "size": 14805,
               "node": {
                 "name": "Rust",
                 "color": "#dea584"
               }
             },
             {
-              "size": 6174,
+              "size": 7015,
               "node": {
                 "name": "CSS",
                 "color": "#663399"
               }
             },
             {
-              "size": 362,
+              "size": 589,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
@@ -1352,42 +1352,42 @@
         "languages": {
           "edges": [
             {
-              "size": 1005582,
+              "size": 1101837,
               "node": {
                 "name": "Svelte",
                 "color": "#ff3e00"
               }
             },
             {
-              "size": 689251,
+              "size": 713263,
               "node": {
                 "name": "TypeScript",
                 "color": "#3178c6"
               }
             },
             {
-              "size": 428345,
+              "size": 433754,
               "node": {
                 "name": "JavaScript",
                 "color": "#f1e05a"
               }
             },
             {
-              "size": 12394,
+              "size": 14805,
               "node": {
                 "name": "Rust",
                 "color": "#dea584"
               }
             },
             {
-              "size": 6174,
+              "size": 7015,
               "node": {
                 "name": "CSS",
                 "color": "#663399"
               }
             },
             {
-              "size": 362,
+              "size": 589,
               "node": {
                 "name": "HTML",
                 "color": "#e34c26"
@@ -1458,14 +1458,14 @@
         "languages": {
           "edges": [
             {
-              "size": 462181,
+              "size": 621102,
               "node": {
                 "name": "TypeScript",
                 "color": "#3178c6"
               }
             },
             {
-              "size": 11483,
+              "size": 12169,
               "node": {
                 "name": "CSS",
                 "color": "#663399"
@@ -1491,13 +1491,13 @@
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 37,
+    "totalCommitContributions": 41,
     "totalPullRequestContributions": 5,
     "totalIssueContributions": 1,
     "totalRepositoryContributions": 11,
     "restrictedContributionsCount": 581,
     "contributionCalendar": {
-      "totalContributions": 635,
+      "totalContributions": 639,
       "weeks": [
         {
           "contributionDays": [
@@ -3558,6 +3558,11 @@
               "date": "2026-12-25",
               "contributionCount": 2,
               "weekday": 5
+            },
+            {
+              "date": "2026-12-26",
+              "contributionCount": 4,
+              "weekday": 6
             }
           ]
         }
