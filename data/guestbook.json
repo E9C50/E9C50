@@ -1,7 +1,13 @@
 {
   "coins": 1,
-  "checkins": 1,
+  "checkins": 2,
   "entries": [
+    {
+      "user": "p3ddd",
+      "action": "checkin",
+      "message": "（提交后 GitHub Action 会自动把你的 ID 和留言刻录到主页墙上并关闭本 Issue）：",
+      "date": "2026-12-27"
+    },
     {
       "user": "E9C50",
       "action": "checkin",
