@@ -270,7 +270,7 @@
     ]
   },
   "allRepos": {
-    "totalCount": 31,
+    "totalCount": 32,
     "nodes": [
       {
         "name": "KTV",
@@ -1487,17 +1487,42 @@
             }
           ]
         }
+      },
+      {
+        "name": "game-craft",
+        "description": "Game development team as agent skills: director, game design, game art (pixel 2D, HD-2D, low-poly, AAA), and business (premium + F2P).",
+        "url": "https://github.com/E9C50/game-craft",
+        "homepageUrl": null,
+        "isFork": false,
+        "stargazerCount": 1,
+        "forkCount": 0,
+        "updatedAt": "2026-12-31T09:34:07Z",
+        "primaryLanguage": {
+          "name": "Python",
+          "color": "#3572A5"
+        },
+        "languages": {
+          "edges": [
+            {
+              "size": 100072,
+              "node": {
+                "name": "Python",
+                "color": "#3572A5"
+              }
+            }
+          ]
+        }
       }
     ]
   },
   "contributionsCollection": {
-    "totalCommitContributions": 45,
+    "totalCommitContributions": 49,
     "totalPullRequestContributions": 8,
     "totalIssueContributions": 0,
-    "totalRepositoryContributions": 11,
-    "restrictedContributionsCount": 559,
+    "totalRepositoryContributions": 12,
+    "restrictedContributionsCount": 571,
     "contributionCalendar": {
-      "totalContributions": 623,
+      "totalContributions": 640,
       "weeks": [
         {
           "contributionDays": [
@@ -3551,8 +3576,13 @@
             },
             {
               "date": "2026-12-31",
-              "contributionCount": 4,
+              "contributionCount": 21,
               "weekday": 4
+            },
+            {
+              "date": "2027-01-01",
+              "contributionCount": 0,
+              "weekday": 5
             }
           ]
         }
